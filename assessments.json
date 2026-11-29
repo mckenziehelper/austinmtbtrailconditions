@@ -1,45 +1,45 @@
 {
-  "updated": "2026-11-28T20:11:10Z",
+  "updated": "2026-11-29T11:08:21Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "0.19 in. this week, none in 3 days; dry, though low creekside spots may be damp."
+      "reason": "0.19 in. this week, none in 3 days; dry, though low creekside spots could still be damp."
     },
     {
       "trail": "Barton Creek Greenbelt",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week on rock, none in 3 days, and no creek flow."
+      "reason": "Only 0.03 in. this week on rock, none in 3 days, and no creek flow."
     },
     {
       "trail": "Walnut Creek",
       "prediction": "Dry",
-      "reason": "Just 0.04 in. this week and a very low creek; shaded dirt should be dry."
+      "reason": "Just 0.04 in. this week and a very low creek; shaded dirt has dried."
     },
     {
       "trail": "South Austin Trail Network",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week, no rain in 2 days, and no creek flow."
+      "reason": "Only 0.04 in. this week, none in 3 days, and no creek flow."
     },
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "0.19 in. this week, none in 3 days; dry, though shaded spots may be damp."
+      "reason": "0.19 in. this week, none in 3 days; dry, though shaded spots could be slightly damp."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "0.20 in. this week, none in 3 days, and Bull Creek is low."
+      "reason": "0.12 in. this week, none in 3 days, and Bull Creek is low."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "Only 0.09 in. this week, none in 3 days, and a low creek."
+      "reason": "Only 0.08 in. this week, none in 3 days, and a low creek."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "Light 0.16 in. this week and none in the past 3 days."
+      "reason": "Light 0.14 in. this week and none in the past 3 days."
     },
     {
       "trail": "Muleshoe Bend",
@@ -69,7 +69,7 @@
     {
       "trail": "Lake Georgetown",
       "prediction": "Dry",
-      "reason": "Light 0.16 in. this week, only 0.01 in. in 3 days; rock has dried."
+      "reason": "Light 0.16 in. this week, none in 3 days; rock has dried."
     },
     {
       "trail": "Pedernales Falls",
@@ -84,7 +84,7 @@
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "0.16 in. earlier this week has dried; check park status before going."
+      "reason": "0.16 in. about 5 days ago has dried; check park status before going."
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -104,12 +104,12 @@
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "Light 0.20 in. this week and none in the past 3 days."
+      "reason": "Light 0.12 in. this week and none in the past 3 days."
     },
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week; shaded dirt has had time to dry. Open ride days only."
+      "reason": "No rain in a week; shaded dirt is dry. Open ride days only."
     },
     {
       "trail": "McKinney Roughs",
