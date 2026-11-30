@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T11:09:23Z",
+  "updated": "2026-11-30T20:08:25Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "0.18 in. this week, none in 3 days; dry, though low creekside spots could still be damp."
+      "reason": "0.18 in. this week, none in 3 days; dry, though slow-draining creekside spots may be damp."
     },
     {
       "trail": "Barton Creek Greenbelt",
@@ -14,7 +14,7 @@
     {
       "trail": "Walnut Creek",
       "prediction": "Dry",
-      "reason": "Just 0.04 in. this week, none in 3 days, and a very low creek; shaded dirt is dry."
+      "reason": "Just 0.04 in. this week, none in 3 days, and the creek is very low."
     },
     {
       "trail": "South Austin Trail Network",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week and low soil moisture."
+      "reason": "No rain in two weeks and low soil moisture."
     },
     {
       "trail": "Emma Long",
