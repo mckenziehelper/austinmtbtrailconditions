@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-01T20:08:35Z",
+  "updated": "2026-12-02T11:09:10Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.177,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.176,
+      "rainChance24h": 25,
       "source": "claude",
-      "reason": "0.18 in. this week, none in 3 days; slow-draining but dry enough."
+      "reason": "0.02 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "Barton Creek Greenbelt",
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.218,
-      "rainChance24h": 0,
-      "crossingStage": 1.68,
+      "temperature": "Cool",
+      "soilMoisture": 0.219,
+      "rainChance24h": 19,
+      "crossingStage": 1.67,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days; creek low (0.0 cfs)."
+      "reason": "0.02 in. this week, none in 3 days; rocky and drains fast; creek low (0.0 cfs)."
     },
     {
       "trail": "Walnut Creek",
       "station": "Pflugerville 3 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.243,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.246,
+      "rainChance24h": 21,
       "crossingStage": 0.03,
       "crossingFlow": null,
       "source": "claude",
-      "reason": "0.04 in. this week, none in 3 days; shaded but little rain to hold."
+      "reason": "0.03 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "South Austin Trail Network",
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.212,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.219,
+      "rainChance24h": 18,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
@@ -56,37 +56,37 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.177,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.176,
+      "rainChance24h": 26,
       "source": "claude",
-      "reason": "0.18 in. this week, none in 3 days."
+      "reason": "0.02 in. this week, none in 3 days."
     },
     {
       "trail": "St Edwards",
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.243,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.246,
+      "rainChance24h": 23,
       "crossingStage": 1.52,
       "crossingFlow": 0.62,
       "source": "claude",
-      "reason": "0.11 in. this week, none in 3 days; creek low (0.65 cfs)."
+      "reason": "0.01 in. this week, none in 3 days; creek low (0.62 cfs)."
     },
     {
       "trail": "Bull Creek",
       "station": "Bull Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.243,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.246,
+      "rainChance24h": 22,
       "crossingStage": 1.52,
       "crossingFlow": 0.62,
       "source": "claude",
-      "reason": "0.07 in. this week, none in 3 days; creek low (0.65 cfs)."
+      "reason": "0.03 in. this week, none in 3 days; creek low (0.62 cfs)."
     },
     {
       "trail": "Mt Lakeway",
@@ -94,96 +94,96 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.207,
-      "rainChance24h": 0,
+      "soilMoisture": 0.208,
+      "rainChance24h": 23,
       "source": "claude",
-      "reason": "0.14 in. this week, none in 3 days."
+      "reason": "0.03 in. this week, none in 3 days."
     },
     {
       "trail": "Muleshoe Bend",
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.198,
-      "rainChance24h": 0,
+      "temperature": "Mild",
+      "soilMoisture": 0.199,
+      "rainChance24h": 28,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days; shaded but little rain to hold."
+      "reason": "0.01 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "Pace Bend",
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.198,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.199,
+      "rainChance24h": 29,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days; rocky ground dries fast."
+      "reason": "0.01 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "Bluff Creek Ranch",
       "station": "Waldeck 1 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.092,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.096,
+      "rainChance24h": 26,
       "source": "claude",
-      "reason": "No rain in two weeks; shaded but little rain to hold."
+      "reason": "0.00 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "Emma Long",
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.221,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.225,
+      "rainChance24h": 22,
       "source": "claude",
-      "reason": "0.08 in. this week, none in 3 days; rocky ground dries fast."
+      "reason": "0.04 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "Flat Rock Ranch",
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.205,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.221,
+      "rainChance24h": 12,
       "source": "claude",
-      "reason": "0.15 in. this week, none in 3 days; dry, but closed Nov-Dec for hunting."
+      "reason": "0.01 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "Lake Georgetown",
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.175,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.173,
+      "rainChance24h": 27,
       "source": "claude",
-      "reason": "0.16 in. this week, none in 3 days; rocky ground dries fast."
+      "reason": "0.02 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "Pedernales Falls",
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.189,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.194,
+      "rainChance24h": 18,
       "source": "claude",
-      "reason": "0.11 in. this week, none in 3 days; rocky ground dries fast."
+      "reason": "0.01 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "McKinney Falls",
       "station": "Onion Creek at Hwy 183, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.218,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.219,
+      "rainChance24h": 14,
       "crossingStage": 4.55,
       "crossingFlow": 1.2,
       "source": "claude",
@@ -195,177 +195,177 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.192,
-      "rainChance24h": 0,
+      "soilMoisture": 0.196,
+      "rainChance24h": 21,
       "source": "claude",
-      "reason": "0.16 in. this week, none in 3 days."
+      "reason": "0.01 in. this week, none in 3 days."
     },
     {
       "trail": "Reveille Peak Ranch",
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.217,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.228,
+      "rainChance24h": 49,
       "source": "claude",
-      "reason": "0.08 in. this week, none in 3 days."
+      "reason": "0.00 in. this week, none in 3 days."
     },
     {
       "trail": "Rocky Hill Ranch",
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.099,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.103,
+      "rainChance24h": 11,
       "source": "claude",
-      "reason": "No rain in two weeks; shaded but little rain to hold."
+      "reason": "0.00 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "Spider Mountain",
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.194,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.205,
+      "rainChance24h": 49,
       "source": "claude",
-      "reason": "0.08 in. this week, none in 3 days."
+      "reason": "0.00 in. this week, none in 3 days."
     },
     {
       "trail": "Thumper",
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.243,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.246,
+      "rainChance24h": 23,
       "source": "claude",
-      "reason": "0.11 in. this week, none in 3 days."
+      "reason": "0.01 in. this week, none in 3 days."
     },
     {
       "trail": "Forrest Creek Ranch",
       "station": "Cedar Creek 3 WSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.194,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.186,
+      "rainChance24h": 13,
       "source": "claude",
-      "reason": "No rain in two weeks; shaded but little rain to hold."
+      "reason": "0.00 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture."
     },
     {
       "trail": "McKinney Roughs",
       "station": "Cedar Creek near Bastrop",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
+      "temperature": "Cool",
       "soilMoisture": 0.109,
-      "rainChance24h": 0,
+      "rainChance24h": 11,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days."
+      "reason": "0.00 in. this week, none in 3 days."
     },
     {
       "trail": "Bauerle Ranch",
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.19,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.186,
+      "rainChance24h": 17,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "0.03 in. this week, none in 3 days; creek low (0.0 cfs)."
+      "reason": "0.03 in. this week, none in 3 days; shaded/slow but too little rain to hold moisture; creek low (0.0 cfs)."
     },
     {
       "trail": "Grelle",
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.173,
-      "rainChance24h": 0,
+      "temperature": "Mild",
+      "soilMoisture": 0.174,
+      "rainChance24h": 27,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days; rocky ground dries fast."
+      "reason": "0.01 in. this week, none in 3 days; rocky and drains fast."
     },
     {
       "trail": "Shaffer Bend",
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
-      "soilMoisture": 0.217,
-      "rainChance24h": 0,
+      "temperature": "Cool",
+      "soilMoisture": 0.224,
+      "rainChance24h": 33,
       "source": "claude",
-      "reason": "0.12 in. this week, none in 3 days."
+      "reason": "0.01 in. this week, none in 3 days."
     },
     {
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Cedar Creek 3 WSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Cedar Creek near Bastrop",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Lakeway 2 E",
@@ -383,37 +383,37 @@
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Cool"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Pflugerville 3 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Mild"
     },
     {
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     }
   ]
 }
