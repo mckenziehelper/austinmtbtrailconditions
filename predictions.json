@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:08:37Z",
+  "updated": "2026-12-04T20:12:22Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -115,7 +115,7 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Hot",
+      "temperature": "Warm",
       "soilMoisture": 0.248,
       "rainChance24h": 31,
       "source": "claude",
@@ -126,7 +126,7 @@
       "station": "Waldeck 1 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Hot",
+      "temperature": "Warm",
       "soilMoisture": 0.085,
       "rainChance24h": 37,
       "source": "claude",
@@ -170,7 +170,7 @@
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Hot",
+      "temperature": "Warm",
       "soilMoisture": 0.187,
       "rainChance24h": 21,
       "source": "claude",
@@ -216,7 +216,7 @@
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm",
+      "temperature": "Hot",
       "soilMoisture": 0.081,
       "rainChance24h": 33,
       "source": "claude",
@@ -329,13 +329,13 @@
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Warm"
+      "temperature": "Hot"
     },
     {
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Hot"
+      "temperature": "Warm"
     },
     {
       "station": "Florence 3 SW",
@@ -353,7 +353,7 @@
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Hot"
+      "temperature": "Warm"
     },
     {
       "station": "Jollyville 2 SW",
@@ -363,8 +363,8 @@
     },
     {
       "station": "Lake Austin at Cortana Shores",
-      "prediction": "Wet",
-      "isDry": false,
+      "prediction": "Dry",
+      "isDry": true,
       "temperature": "Warm"
     },
     {
