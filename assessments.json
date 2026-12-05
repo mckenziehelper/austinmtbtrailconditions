@@ -1,125 +1,125 @@
 {
-  "updated": "2026-12-05T11:08:05Z",
+  "updated": "2026-12-05T20:08:12Z",
   "results": [
     {
       "trail": "Brushy Creek",
-      "prediction": "Dry",
-      "reason": "Gauge shows no rain in a week; slow drainage but forecast model's 0.87 in. isn't confirmed. Dry."
+      "prediction": "Wet",
+      "reason": "0.10 in. this morning on a slow-draining, partly shaded trail; likely slick."
     },
     {
       "trail": "Barton Creek Greenbelt",
       "prediction": "Dry",
-      "reason": "No gauge rain in 7 days, creek low at 1.67 ft with no flow; rocky and dry."
+      "reason": "No gauge rain in a week, creek at 1.67 ft with no flow; rocky and drains fast."
     },
     {
       "trail": "Walnut Creek",
       "prediction": "Dry",
-      "reason": "Only 0.01 in. this week; shaded dirt has the highest soil moisture but is drying fast."
+      "reason": "Gauge rain just 0.01 in. this week and creek is low, though heavy shade and rain forecast."
     },
     {
       "trail": "South Austin Trail Network",
       "prediction": "Dry",
-      "reason": "No gauge rain in 7 days; Slaughter Creek low at 3.27 ft, no flow."
+      "reason": "Only 0.01 in. gauge rain in a week and Slaughter Creek has no flow, so Dry despite rule."
     },
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "Gauge shows 0.00 in. for the week; shaded spots may be damp but trail is rideable."
+      "reason": "Just 0.10 in. this morning at the gauge; light and unlikely to leave much mud."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "No gauge rain in 7 days; Bull Creek crossing low at 1.52 ft."
+      "reason": "No gauge rain in 3 days, Bull Creek low at 1.52 ft; warm and evaporating."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. in a week; creek crossing low at 1.52 ft and 0.62 cfs."
+      "reason": "Only 0.04 in. in a week and creek low at 1.52 ft with little flow."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "0.03 in. in a week and dry air; nothing to hold moisture."
+      "reason": "0.03 in. in the past week at the gauge and warm; no mud expected."
     },
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "Just 0.01 in. this week; shade is the only risk and soil moisture is moderate."
+      "reason": "Just 0.01 in. in a week; shaded, but soil has had time to dry."
     },
     {
       "trail": "Pace Bend",
       "prediction": "Dry",
-      "reason": "0.05 in. in a week on rocky terrain; dry."
+      "reason": "0.05 in. in a week on rocky terrain; dries fast."
     },
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "0.07 in. in a week and low soil moisture (0.10) despite heavy shade."
+      "reason": "0.07 in. in a week and soil moisture is low; rain forecast but not yet fallen."
     },
     {
       "trail": "Emma Long",
       "prediction": "Dry",
-      "reason": "0.02 in. in a week; limestone ledges shed water. Dry."
+      "reason": "0.02 in. in a week on rocky trails; model rain not confirmed by gauge."
     },
     {
       "trail": "Flat Rock Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week and rocky terrain; dry."
+      "reason": "No gauge rain in a week and rocky surface; closes when wet but not now."
     },
     {
       "trail": "Lake Georgetown",
       "prediction": "Dry",
-      "reason": "0.07 in. in a week on rocky ground; dry."
+      "reason": "0.07 in. in a week on rocky terrain; drains quickly."
     },
     {
       "trail": "Pedernales Falls",
       "prediction": "Dry",
-      "reason": "No rain in a week, low soil moisture, rocky; dry."
+      "reason": "No gauge rain in a week, rocky, and soil moisture is low."
     },
     {
       "trail": "McKinney Falls",
       "prediction": "Dry",
-      "reason": "0.27 in. two days ago, now dried; creek low at 4.62 ft, 2.16 cfs."
+      "reason": "0.27 in. three days ago and Onion Creek flowing only 2.16 cfs; dried since."
     },
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "No gauge rain in a week; dirt trails are dry."
+      "reason": "No gauge rain in a week; 0.44 in. forecast but not yet fallen."
     },
     {
       "trail": "Reveille Peak Ranch",
       "prediction": "Dry",
-      "reason": "No gauge rain in a week; dry."
+      "reason": "No rain at the gauge in a week; warm and dry."
     },
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Dry",
-      "reason": "0.09 in. in a week and very low soil moisture (0.07); shade not an issue."
+      "reason": "0.09 in. in a week and very low soil moisture despite heavy shade."
     },
     {
       "trail": "Spider Mountain",
       "prediction": "Dry",
-      "reason": "No rain in a week; dry. Light rain is possible tomorrow."
+      "reason": "No rain at the gauge in a week; warm and dry."
     },
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "No gauge rain in 7 days; dry."
+      "reason": "No gauge rain in 3 days and warm; trails have dried."
     },
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Dry",
-      "reason": "0.10 in. in a week and low soil moisture; shaded dirt has dried out."
+      "reason": "0.10 in. three days ago, shaded dirt but low soil moisture; likely dry."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Dry",
-      "reason": "No rain in a week and low soil moisture (0.11); dry."
+      "reason": "0.01 in. in a week and low soil moisture; rule-based Wet looks overcautious."
     },
     {
       "trail": "Bauerle Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week; Slaughter Creek low with no flow, so the loop is not flooded."
+      "reason": "0.01 in. in a week and Slaughter Creek has no flow; slow drainage but no rain."
     },
     {
       "trail": "Grelle",
@@ -129,7 +129,7 @@
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "0.02 in. in a week; dry."
+      "reason": "0.02 in. in a week and warm; dry."
     }
   ]
 }
