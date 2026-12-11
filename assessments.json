@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:08:45Z",
+  "updated": "2026-12-11T11:08:43Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -49,7 +49,7 @@
     {
       "trail": "Pace Bend",
       "prediction": "Dry",
-      "reason": "Rocky, with only 0.03 in. this week and none in the last day."
+      "reason": "Rocky, with only 0.02 in. this week and none in the last day."
     },
     {
       "trail": "Bluff Creek Ranch",
@@ -59,7 +59,7 @@
     {
       "trail": "Emma Long",
       "prediction": "Dry",
-      "reason": "Just 0.07 in. this week, none in the last day, on rocky ledges that dry fast."
+      "reason": "Just 0.06 in. this week, none in the last day, on rocky ledges that dry fast."
     },
     {
       "trail": "Flat Rock Ranch",
@@ -84,7 +84,7 @@
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.11 in. this week and 0.01 in. in the last day; sandy trail should be dry."
+      "reason": "Only 0.11 in. this week and none in the last day; sandy trail should be dry."
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -114,7 +114,7 @@
     {
       "trail": "McKinney Roughs",
       "prediction": "Dry",
-      "reason": "Only 0.08 in. this week and soil is very dry."
+      "reason": "Only 0.08 in. this week, none in 2 days, and soil is very dry."
     },
     {
       "trail": "Bauerle Ranch",
@@ -129,7 +129,7 @@
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week, 0.01 in. in the last day, with drying since."
+      "reason": "Only 0.10 in. this week, none in the last day, with drying since."
     }
   ]
 }
