@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:36:12Z",
+  "updated": "2026-12-12T10:37:15Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -74,7 +74,8 @@
     },
     {
       "trail": "Pedernales Falls",
-      "status": "open",
+      "status": "caution",
+      "statusNote": "Park closed Dec 14-17 for deer hunts",
       "source": "https://tpwd.texas.gov/state-parks/pedernales-falls"
     },
     {
@@ -95,12 +96,14 @@
     },
     {
       "trail": "Rocky Hill Ranch",
-      "status": "open",
-      "source": "https://www.rockyhillranch.com/"
+      "status": "caution",
+      "statusNote": "Closed for day use Sat Dec 19 for Fat Chuck's Revenge",
+      "source": "https://www.rockyhillranch.com/events"
     },
     {
       "trail": "Spider Mountain",
-      "status": "open",
+      "status": "caution",
+      "statusNote": "Hill Country Downhill race Dec 11-12; expect race traffic",
       "source": "https://www.spidermountain.com/"
     },
     {

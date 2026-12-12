@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T04:57:01Z",
+  "updated": "2026-12-12T10:37:38Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -7,10 +7,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.248,
-      "rainChance24h": 1,
+      "soilMoisture": 0.251,
+      "rainChance24h": 3,
       "source": "claude",
-      "reason": "Only 0.14 in. this week and none in the last day; shade/slow spots may be damp."
+      "reason": "Only 0.14 in. this week and none in the last day; shade/slow spots may be damp.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Barton Creek Greenbelt",
@@ -18,11 +20,13 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.258,
-      "rainChance24h": 1,
+      "soilMoisture": 0.246,
+      "rainChance24h": 4,
       "crossingStage": 1.69,
       "crossingFlow": 0.0,
-      "source": "rule"
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Walnut Creek",
@@ -30,12 +34,14 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.326,
-      "rainChance24h": 1,
+      "soilMoisture": 0.297,
+      "rainChance24h": 6,
       "crossingStage": 0.03,
       "crossingFlow": null,
       "source": "claude",
-      "reason": "Only 0.01 in. this week and none in the last day; shade/slow spots may be damp."
+      "reason": "Only 0.01 in. this week and none in the last day; shade/slow spots may be damp.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "South Austin Trail Network",
@@ -43,11 +49,13 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.239,
-      "rainChance24h": 1,
+      "soilMoisture": 0.234,
+      "rainChance24h": 4,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
-      "source": "rule"
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Suburban Ninja",
@@ -55,10 +63,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.248,
-      "rainChance24h": 1,
+      "soilMoisture": 0.251,
+      "rainChance24h": 3,
       "source": "claude",
-      "reason": "Only 0.14 in. this week and none in the last day."
+      "reason": "Only 0.14 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "St Edwards",
@@ -66,12 +76,14 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.326,
-      "rainChance24h": 1,
+      "soilMoisture": 0.297,
+      "rainChance24h": 3,
       "crossingStage": 1.5,
       "crossingFlow": 1.91,
       "source": "claude",
-      "reason": "Only 0.04 in. this week and none in the last day; creek low at 2 cfs."
+      "reason": "Only 0.04 in. this week and none in the last day; creek low at 2 cfs.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Bull Creek",
@@ -79,12 +91,14 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.326,
-      "rainChance24h": 1,
+      "soilMoisture": 0.297,
+      "rainChance24h": 4,
       "crossingStage": 1.5,
       "crossingFlow": 1.91,
       "source": "claude",
-      "reason": "Only 0.04 in. this week and none in the last day; creek low at 2 cfs."
+      "reason": "Only 0.04 in. this week and none in the last day; creek low at 2 cfs.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Mt Lakeway",
@@ -92,21 +106,24 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.26,
+      "soilMoisture": 0.241,
       "rainChance24h": 3,
       "source": "claude",
-      "reason": "Only 0.03 in. this week and none in the last day."
+      "reason": "Only 0.03 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Muleshoe Bend",
       "station": "Spicewood 2 NNE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.249,
-      "rainChance24h": 0,
-      "source": "claude",
-      "reason": "Only 0.03 in. this week and none in the last day; shade/slow spots may be damp."
+      "soilMoisture": 0.241,
+      "rainChance24h": 1,
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Pace Bend",
@@ -114,10 +131,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.249,
+      "soilMoisture": 0.241,
       "rainChance24h": 2,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and none in the last day."
+      "reason": "Only 0.02 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Bluff Creek Ranch",
@@ -125,10 +144,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.104,
-      "rainChance24h": 2,
+      "soilMoisture": 0.086,
+      "rainChance24h": 6,
       "source": "claude",
-      "reason": "Only 0.11 in. this week and none in the last day; no rain in 3 days; shade/slow spots may be damp."
+      "reason": "Only 0.11 in. this week and none in the last day; no rain in 3 days; shade/slow spots may be damp.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Emma Long",
@@ -136,10 +157,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.298,
-      "rainChance24h": 1,
+      "soilMoisture": 0.275,
+      "rainChance24h": 4,
       "source": "claude",
-      "reason": "Only 0.06 in. this week and none in the last day."
+      "reason": "Only 0.06 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Flat Rock Ranch",
@@ -147,10 +170,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.199,
+      "soilMoisture": 0.203,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.11 in. this week and none in the last day."
+      "reason": "Only 0.11 in. this week and none in the last day.",
+      "status": "closed",
+      "statusNote": "Closed Nov-Dec for hunting season",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Lake Georgetown",
@@ -158,10 +184,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.233,
-      "rainChance24h": 1,
+      "soilMoisture": 0.237,
+      "rainChance24h": 2,
       "source": "claude",
-      "reason": "Only 0.09 in. this week and none in the last day."
+      "reason": "Only 0.09 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Pedernales Falls",
@@ -169,10 +197,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.202,
+      "soilMoisture": 0.197,
       "rainChance24h": 1,
       "source": "claude",
-      "reason": "Only 0.03 in. this week and none in the last day."
+      "reason": "Only 0.03 in. this week and none in the last day.",
+      "status": "caution",
+      "statusNote": "Park closed Dec 14-17 for deer hunts",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "McKinney Falls",
@@ -180,11 +211,13 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.258,
-      "rainChance24h": 1,
+      "soilMoisture": 0.246,
+      "rainChance24h": 6,
       "crossingStage": 4.65,
       "crossingFlow": 2.38,
-      "source": "rule"
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Reimers Ranch",
@@ -192,10 +225,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.228,
-      "rainChance24h": 1,
+      "soilMoisture": 0.204,
+      "rainChance24h": 2,
       "source": "claude",
-      "reason": "Only 0.11 in. this week and none in the last day."
+      "reason": "Only 0.11 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -203,10 +238,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.223,
-      "rainChance24h": 0,
+      "soilMoisture": 0.236,
+      "rainChance24h": 1,
       "source": "claude",
-      "reason": "Only 0.17 in. this week and none in the last day."
+      "reason": "Only 0.17 in. this week and none in the last day.",
+      "status": "closed",
+      "statusNote": "Events only; day use ended Oct 2026",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Rocky Hill Ranch",
@@ -214,10 +252,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.104,
-      "rainChance24h": 1,
+      "soilMoisture": 0.071,
+      "rainChance24h": 5,
       "source": "claude",
-      "reason": "Only 0.09 in. this week and none in the last day; no rain in 3 days; shade/slow spots may be damp."
+      "reason": "Only 0.09 in. this week and none in the last day; no rain in 3 days; shade/slow spots may be damp.",
+      "status": "caution",
+      "statusNote": "Closed for day use Sat Dec 19 for Fat Chuck's Revenge",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Spider Mountain",
@@ -225,10 +266,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.174,
-      "rainChance24h": 0,
+      "soilMoisture": 0.179,
+      "rainChance24h": 1,
       "source": "claude",
-      "reason": "Only 0.17 in. this week and none in the last day."
+      "reason": "Only 0.17 in. this week and none in the last day.",
+      "status": "caution",
+      "statusNote": "Hill Country Downhill race Dec 11-12; expect race traffic",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Thumper",
@@ -236,10 +280,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.326,
-      "rainChance24h": 1,
+      "soilMoisture": 0.297,
+      "rainChance24h": 3,
       "source": "claude",
-      "reason": "Only 0.04 in. this week and none in the last day."
+      "reason": "Only 0.04 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Forrest Creek Ranch",
@@ -247,10 +293,13 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.248,
-      "rainChance24h": 1,
+      "soilMoisture": 0.222,
+      "rainChance24h": 16,
       "source": "claude",
-      "reason": "Only 0.09 in. this week and none in the last day; shade/slow spots may be damp."
+      "reason": "Only 0.09 in. this week and none in the last day; shade/slow spots may be damp.",
+      "status": "caution",
+      "statusNote": "Private; open ride days only \u2014 check FB group",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "McKinney Roughs",
@@ -258,10 +307,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.137,
-      "rainChance24h": 1,
+      "soilMoisture": 0.105,
+      "rainChance24h": 13,
       "source": "claude",
-      "reason": "Only 0.08 in. this week and none in the last day."
+      "reason": "Only 0.08 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Bauerle Ranch",
@@ -269,22 +320,25 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.246,
-      "rainChance24h": 1,
+      "soilMoisture": 0.227,
+      "rainChance24h": 5,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
-      "source": "rule"
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Grelle",
       "station": "Spicewood 2 NNE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.194,
-      "rainChance24h": 0,
-      "source": "claude",
-      "reason": "Only 0.03 in. this week and none in the last day."
+      "soilMoisture": 0.189,
+      "rainChance24h": 1,
+      "source": "rule",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "trail": "Shaffer Bend",
@@ -292,10 +346,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.238,
-      "rainChance24h": 0,
+      "soilMoisture": 0.244,
+      "rainChance24h": 1,
       "source": "claude",
-      "reason": "Only 0.10 in. this week and none in the last day."
+      "reason": "Only 0.10 in. this week and none in the last day.",
+      "status": "open",
+      "statusChecked": "2026-12-12T10:37:15Z"
     },
     {
       "station": "Barton Creek at Loop 360, Austin",
