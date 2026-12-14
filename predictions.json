@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T20:09:01Z",
+  "updated": "2026-12-14T20:18:33Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -186,7 +186,7 @@
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Cool",
       "soilMoisture": 0.271,
       "rainChance24h": 0,
       "source": "claude",
@@ -399,7 +399,7 @@
       "station": "Florence 3 SW",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Fredericksburg 10 SSE",
