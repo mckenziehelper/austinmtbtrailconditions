@@ -1,135 +1,135 @@
 {
-  "updated": "2026-12-14T11:09:00Z",
+  "updated": "2026-12-14T20:08:48Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "Just 0.02 in. in the last day; rule says Wet, but that's too little to muddy slow-draining spots."
+      "reason": "Only 0.02 in. in the past week; even this slow-draining trail should be dry."
     },
     {
       "trail": "Barton Creek Greenbelt",
-      "prediction": "Wet",
-      "reason": "0.28 in. Sunday afternoon with little overnight drying; limestone and dirt likely still slick."
+      "prediction": "Dry",
+      "reason": "Light 0.28 in. Sunday on rocky trail and creek not flowing; should be dry despite rule's Wet."
     },
     {
       "trail": "Walnut Creek",
       "prediction": "Wet",
-      "reason": "0.36 in. Sunday afternoon; shaded dirt has had only a cool night to dry."
+      "reason": "0.36 in. Sunday on heavily shaded dirt with cool weather; likely still muddy."
     },
     {
       "trail": "South Austin Trail Network",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. Sunday and Slaughter Creek isn't flowing; rule says Wet, but rain was light."
+      "reason": "Only 0.10 in. Sunday and soil is fairly dry."
     },
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "Just 0.02 in. in the last day; rule says Wet, but that's too little to matter."
+      "reason": "Only 0.02 in. in the past week."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "Light 0.13 in. Sunday and Bull Creek is low at 3.5 cfs; rule says Wet, but expect only damp spots."
+      "reason": "Light 0.13 in. Sunday with no rain since."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Wet",
-      "reason": "0.44 in. Sunday afternoon; muddy spots and creek crossings have had only a night to drain."
+      "reason": "0.44 in. Sunday, damp soil and cool weather; likely still slick."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "No rain at the gauge in the last 3 days."
+      "reason": "No meaningful rain in the past week."
     },
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week; too little to muddy shaded sections."
+      "reason": "Only 0.04 in. in the past week."
     },
     {
       "trail": "Pace Bend",
       "prediction": "Dry",
-      "reason": "Only 0.05 in. in the last day on rocky ground; rule says Wet, but that dries quickly."
+      "reason": "Only 0.05 in. Sunday on rocky trail."
     },
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.59 in. Sunday into evening; heavy shade and slick pine needles will still be wet."
+      "reason": "0.59 in. late Sunday night or early Monday on heavily shaded trail; too soon to dry."
     },
     {
       "trail": "Emma Long",
       "prediction": "Dry",
-      "reason": "Light 0.17 in. Sunday on rocky ledges; rule says Wet, but watch for damp shaded rock."
+      "reason": "Light 0.17 in. Sunday on rocky trail has had time to dry."
     },
     {
       "trail": "Flat Rock Ranch",
       "prediction": "Dry",
-      "reason": "No rain in 3 days and soil is fairly dry."
+      "reason": "No meaningful rain in the past week."
     },
     {
       "trail": "Lake Georgetown",
-      "prediction": "Wet",
-      "reason": "0.20 in. Sunday and damp soil; sharp limestone is slick after only a night of drying."
+      "prediction": "Dry",
+      "reason": "Light 0.20 in. Sunday on rocky trail should be dry despite rule's Wet."
     },
     {
       "trail": "Pedernales Falls",
       "prediction": "Dry",
-      "reason": "No rain in 3 days; rocky ground is dry."
+      "reason": "No meaningful rain in the past week."
     },
     {
       "trail": "McKinney Falls",
       "prediction": "Dry",
-      "reason": "No rain in the last day and Onion Creek is low at 2.3 cfs."
+      "reason": "No meaningful rain in the past several days."
     },
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "No rain in 3 days; sandy soil is dry."
+      "reason": "No meaningful rain in the past week."
     },
     {
       "trail": "Reveille Peak Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. Sunday; rule says Wet, but that's too little to muddy trails."
+      "reason": "Light 0.10 in. Sunday with no rain since."
     },
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Dry",
-      "reason": "Just 0.02 in. this week on sandy hard-pack; rule says Wet, but no real rain fell."
+      "reason": "Only 0.02 in. Sunday and soil is dry."
     },
     {
       "trail": "Spider Mountain",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. Sunday; rule says Wet, but that's a light amount."
+      "reason": "Light 0.10 in. Sunday with no rain since."
     },
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "Light 0.13 in. Sunday on rocky singletrack; rule says Wet, but only damp roots are likely."
+      "reason": "Light 0.13 in. Sunday with no rain since."
     },
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Dry",
-      "reason": "No rain in the last day and 0.03 in. this week."
+      "reason": "Only 0.03 in. in the past week."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. in 3 days and soil is very dry; rule says Wet, but no real rain fell."
+      "reason": "Only 0.08 in. in the past week and soil is dry."
     },
     {
       "trail": "Bauerle Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. Sunday and Slaughter Creek isn't flowing; rule says Wet, but flooding is unlikely."
+      "reason": "Only 0.10 in. Sunday; too little to keep this slow-draining trail wet."
     },
     {
       "trail": "Grelle",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week on rocky ground."
+      "reason": "Only 0.04 in. in the past week on rocky trail."
     },
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "Only 0.05 in. in the last day; rule says Wet, but that's too little to matter."
+      "reason": "Only 0.05 in. Sunday with no rain since."
     }
   ]
 }
