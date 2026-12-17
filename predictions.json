@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:08:57Z",
+  "updated": "2026-12-17T14:48:24Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -7,7 +7,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.21,
+      "soilMoisture": 0.209,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.02 in. this week, none in 3 days; too little to hold even on slow-draining trail."
@@ -18,7 +18,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.218,
+      "soilMoisture": 0.216,
       "rainChance24h": 0,
       "crossingStage": 1.68,
       "crossingFlow": 0.0,
@@ -57,7 +57,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.21,
+      "soilMoisture": 0.209,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.02 in. this week and none in 3 days; even shaded sections should be dry."
@@ -94,7 +94,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.197,
+      "soilMoisture": 0.198,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week and soil is fairly dry."
@@ -105,7 +105,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.225,
+      "soilMoisture": 0.223,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.01 in. this week; no meaningful rain to keep shaded trail wet."
@@ -116,7 +116,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.225,
+      "soilMoisture": 0.223,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.06 in. this week; rocky trail is dry."
@@ -127,7 +127,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.137,
+      "soilMoisture": 0.136,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Rule says Wet, but 0.59 in. was over 3 days ago, 0.29 in. evaporated since, and soil is dry (0.14)."
@@ -138,7 +138,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.233,
+      "soilMoisture": 0.231,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.17 in. this week, none in 3 days; limestone ledges have dried."
@@ -149,7 +149,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.187,
+      "soilMoisture": 0.186,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, so trail is dry, though the ranch is closed Nov-Dec for hunting."
@@ -160,7 +160,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.206,
+      "soilMoisture": 0.204,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.01 in. this week; rocky, partly open trail is dry."
@@ -171,7 +171,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.18,
+      "soilMoisture": 0.179,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week and soil is fairly dry."
@@ -182,10 +182,10 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.218,
+      "soilMoisture": 0.216,
       "rainChance24h": 0,
-      "crossingStage": 4.65,
-      "crossingFlow": 2.38,
+      "crossingStage": 4.64,
+      "crossingFlow": 2.3,
       "source": "claude",
       "reason": "Only 0.02 in. this week; Onion Creek is low at 2.5 cfs."
     },
@@ -195,7 +195,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.184,
+      "soilMoisture": 0.183,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week; sandy trail is dry."
@@ -206,7 +206,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.239,
+      "soilMoisture": 0.24,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.10 in. this week, none in 3 days; too little to leave mud."
@@ -228,7 +228,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.17,
+      "soilMoisture": 0.171,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.10 in. this week, none in 3 days, and soil is fairly dry."
@@ -250,7 +250,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.225,
+      "soilMoisture": 0.223,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week; shaded dirt trail is dry."
@@ -261,7 +261,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.103,
+      "soilMoisture": 0.102,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.02 in. this week and soil is very dry (0.10)."
@@ -272,7 +272,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.201,
+      "soilMoisture": 0.198,
       "rainChance24h": 0,
       "crossingStage": 3.26,
       "crossingFlow": 0.0,
@@ -285,7 +285,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.164,
+      "soilMoisture": 0.162,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.01 in. this week; rocky trail with fairly dry soil."
@@ -296,7 +296,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.21,
+      "soilMoisture": 0.209,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.05 in. this week, none in 3 days; wide ranch trails are dry."
