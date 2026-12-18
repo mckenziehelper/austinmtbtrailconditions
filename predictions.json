@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T21:14:40Z",
+  "updated": "2026-12-18T23:16:54Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.187,
+      "temperature": "Cool",
+      "soilMoisture": 0.184,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.02 in. this week, none in 3 days; slow drainage but little water to hold."
@@ -18,7 +18,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.197,
+      "soilMoisture": 0.195,
       "rainChance24h": 0,
       "crossingStage": 1.69,
       "crossingFlow": 0.0,
@@ -31,7 +31,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.223,
+      "soilMoisture": 0.221,
       "rainChance24h": 0,
       "crossingStage": 0.03,
       "crossingFlow": null,
@@ -44,7 +44,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.158,
+      "soilMoisture": 0.156,
       "rainChance24h": 0,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
@@ -56,8 +56,8 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.187,
+      "temperature": "Cool",
+      "soilMoisture": 0.184,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.02 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -67,8 +67,8 @@
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.223,
+      "temperature": "Cool",
+      "soilMoisture": 0.221,
       "rainChance24h": 0,
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
@@ -81,7 +81,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.223,
+      "soilMoisture": 0.221,
       "rainChance24h": 0,
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
@@ -94,7 +94,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.178,
+      "soilMoisture": 0.175,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; dry soil and no rain forecast."
@@ -105,7 +105,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.203,
+      "soilMoisture": 0.199,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; shaded but soil is dry enough."
@@ -115,8 +115,8 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.203,
+      "temperature": "Cool",
+      "soilMoisture": 0.199,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.06 in. this week, none in 3 days; rocky surface drains fast."
@@ -126,8 +126,8 @@
       "station": "Waldeck 1 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.114,
+      "temperature": "Cool",
+      "soilMoisture": 0.113,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.59 in. this week, none in 3 days; shaded but soil is dry enough."
@@ -138,7 +138,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.214,
+      "soilMoisture": 0.212,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.17 in. this week, none in 3 days; rocky surface drains fast."
@@ -148,8 +148,8 @@
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.161,
+      "temperature": "Cool",
+      "soilMoisture": 0.156,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; rocky surface drains fast."
@@ -159,8 +159,8 @@
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.184,
+      "temperature": "Cool",
+      "soilMoisture": 0.182,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.01 in. this week, none in 3 days; rocky surface drains fast."
@@ -170,8 +170,8 @@
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.162,
+      "temperature": "Cool",
+      "soilMoisture": 0.159,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; rocky surface drains fast."
@@ -182,7 +182,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.197,
+      "soilMoisture": 0.195,
       "rainChance24h": 0,
       "crossingStage": 4.65,
       "crossingFlow": 2.38,
@@ -194,8 +194,8 @@
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.164,
+      "temperature": "Cool",
+      "soilMoisture": 0.161,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; dry soil and no rain forecast."
@@ -205,8 +205,8 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.22,
+      "temperature": "Cool",
+      "soilMoisture": 0.217,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.10 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -217,7 +217,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.095,
+      "soilMoisture": 0.093,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.02 in. this week, none in 3 days; shaded but soil is dry enough."
@@ -227,8 +227,8 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.152,
+      "temperature": "Cool",
+      "soilMoisture": 0.15,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.10 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -238,8 +238,8 @@
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.223,
+      "temperature": "Cool",
+      "soilMoisture": 0.221,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.13 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -250,7 +250,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.195,
+      "soilMoisture": 0.192,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; shaded but soil is dry enough."
@@ -261,7 +261,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.086,
+      "soilMoisture": 0.085,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.02 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -272,7 +272,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.174,
+      "soilMoisture": 0.172,
       "rainChance24h": 0,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
@@ -285,7 +285,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Mild",
-      "soilMoisture": 0.147,
+      "soilMoisture": 0.144,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in a week; rocky surface drains fast."
@@ -295,8 +295,8 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.191,
+      "temperature": "Cool",
+      "soilMoisture": 0.188,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "0.05 in. this week, none in 3 days; dry soil and no rain forecast."
@@ -323,7 +323,7 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Colorado River at Smithville",
@@ -335,31 +335,31 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Lake Austin at Cortana Shores",
@@ -377,7 +377,7 @@
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Manchaca 4 W",
@@ -389,7 +389,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
@@ -413,7 +413,7 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     }
   ]
 }
