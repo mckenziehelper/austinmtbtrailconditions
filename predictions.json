@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:15:01Z",
+  "updated": "2026-12-18T11:09:10Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -10,7 +10,7 @@
       "soilMoisture": 0.196,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "0.02 in. this week, none in 3 days; too little to matter even on this slow-draining trail."
+      "reason": "0.02 in. this week, none in 3 days; slow drainage but nothing left to hold water."
     },
     {
       "trail": "Barton Creek Greenbelt",
@@ -36,7 +36,7 @@
       "crossingStage": 0.03,
       "crossingFlow": null,
       "source": "claude",
-      "reason": "0.36 in. this week, none in 3 days, 0.33 in. evaporated; shaded dirt has had time to dry."
+      "reason": "0.36 in. this week, none in 3 days; shaded dirt dry-ish, crossing near zero flow."
     },
     {
       "trail": "South Austin Trail Network",
@@ -44,12 +44,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.164,
+      "soilMoisture": 0.165,
       "rainChance24h": 0,
       "crossingStage": 3.26,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "Only 0.16 in. this week, trace in 3 days; Slaughter Creek not flowing."
+      "reason": "0.16 in. this week, none in 3 days; low soil moisture and Slaughter Creek at 0 cfs."
     },
     {
       "trail": "Suburban Ninja",
@@ -60,7 +60,7 @@
       "soilMoisture": 0.196,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and none in 3 days; even shaded sections should be dry."
+      "reason": "0.02 in. this week, none in 3 days; even shaded sections should have dried."
     },
     {
       "trail": "St Edwards",
@@ -73,7 +73,7 @@
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
       "source": "claude",
-      "reason": "0.13 in. this week, none in 3 days; Bull Creek low at 1.6 cfs."
+      "reason": "0.13 in. this week, none in 3 days; Bull Creek crossing only 1.6 cfs."
     },
     {
       "trail": "Bull Creek",
@@ -86,7 +86,7 @@
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
       "source": "claude",
-      "reason": "0.44 in. this week but none in 3 days, and Bull Creek is low at 1.6 cfs."
+      "reason": "0.44 in. a few days back, none in 3 days; creek only 1.6 cfs and soil dry."
     },
     {
       "trail": "Mt Lakeway",
@@ -97,7 +97,7 @@
       "soilMoisture": 0.187,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "No rain in the past week and none expected in the next day."
+      "reason": "No rain this week and none forecast; soil dry."
     },
     {
       "trail": "Muleshoe Bend",
@@ -108,7 +108,7 @@
       "soilMoisture": 0.212,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.01 in. this week; shaded trail is dry."
+      "reason": "0.01 in. this week; heavy shade but soil moisture low, no recent rain."
     },
     {
       "trail": "Pace Bend",
@@ -119,7 +119,7 @@
       "soilMoisture": 0.212,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.06 in. this week; rocky trail is dry."
+      "reason": "0.06 in. this week, none in 3 days; rocky and dry."
     },
     {
       "trail": "Bluff Creek Ranch",
@@ -130,18 +130,18 @@
       "soilMoisture": 0.125,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "0.59 in. this week but none in 3 days and soil is fairly dry (0.14) despite heavy shade."
+      "reason": "0.59 in. several days ago, none in 3 days; shaded but soil moisture is low."
     },
     {
       "trail": "Emma Long",
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.223,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "0.17 in. this week, none in 3 days; limestone ledges are dry."
+      "reason": "0.17 in. this week, none in 3 days; rocky surface dries fast."
     },
     {
       "trail": "Flat Rock Ranch",
@@ -152,7 +152,7 @@
       "soilMoisture": 0.171,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "No rain this week so the surface is dry; note it is closed Nov-Dec for hunting."
+      "reason": "No rain this week, none forecast; rocky and dry."
     },
     {
       "trail": "Lake Georgetown",
@@ -163,7 +163,7 @@
       "soilMoisture": 0.192,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.01 in. this week; rocky limestone is dry."
+      "reason": "0.01 in. this week, none in 3 days; rocky, soil dry."
     },
     {
       "trail": "Pedernales Falls",
@@ -174,7 +174,7 @@
       "soilMoisture": 0.169,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "No rain in the past week; rocky trails are dry."
+      "reason": "No rain this week and dry soil; rocky and open."
     },
     {
       "trail": "McKinney Falls",
@@ -187,7 +187,7 @@
       "crossingStage": 4.64,
       "crossingFlow": 2.3,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and Onion Creek is low at 2.3 cfs."
+      "reason": "0.02 in. this week; creek crossing at 2.3 cfs is not a concern."
     },
     {
       "trail": "Reimers Ranch",
@@ -195,10 +195,10 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Very Cold",
-      "soilMoisture": 0.172,
+      "soilMoisture": 0.173,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "No rain in the past week; sandy trail and limestone slabs are dry."
+      "reason": "No rain this week and soil dry; nothing to make dirt muddy."
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -209,7 +209,7 @@
       "soilMoisture": 0.232,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.10 in. this week, none in 3 days; dry."
+      "reason": "0.10 in. this week, none in 3 days; too little to matter."
     },
     {
       "trail": "Rocky Hill Ranch",
@@ -220,7 +220,7 @@
       "soilMoisture": 0.102,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and soil is dry (0.11), even under heavy shade."
+      "reason": "0.02 in. this week; very dry soil even under heavy shade."
     },
     {
       "trail": "Spider Mountain",
@@ -231,7 +231,7 @@
       "soilMoisture": 0.164,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.10 in. this week, none in 3 days; dry."
+      "reason": "0.10 in. this week, none in 3 days; soil dry."
     },
     {
       "trail": "Thumper",
@@ -242,7 +242,7 @@
       "soilMoisture": 0.232,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "0.13 in. this week and none in 3 days; rocky, rooty trail has dried."
+      "reason": "0.13 in. this week, none in 3 days; soil dry, no rain forecast."
     },
     {
       "trail": "Forrest Creek Ranch",
@@ -253,7 +253,7 @@
       "soilMoisture": 0.206,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "No rain in the past week; shaded dirt is dry."
+      "reason": "No rain this week; shaded dirt but soil is dry."
     },
     {
       "trail": "McKinney Roughs",
@@ -264,7 +264,7 @@
       "soilMoisture": 0.092,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and soil is dry (0.10)."
+      "reason": "0.02 in. this week; soil moisture very low."
     },
     {
       "trail": "Bauerle Ranch",
@@ -272,12 +272,12 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.183,
+      "soilMoisture": 0.184,
       "rainChance24h": 0,
       "crossingStage": 3.26,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "0.16 in. this week, trace in 3 days; Slaughter Creek not flowing, no flooding."
+      "reason": "0.16 in. this week, none in 3 days; slow drainage but creek at 0 cfs, soil dry."
     },
     {
       "trail": "Grelle",
@@ -288,7 +288,7 @@
       "soilMoisture": 0.153,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.01 in. this week; rocky singletrack is dry."
+      "reason": "0.01 in. this week; rocky and dry."
     },
     {
       "trail": "Shaffer Bend",
@@ -296,10 +296,10 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.198,
+      "soilMoisture": 0.199,
       "rainChance24h": 0,
       "source": "claude",
-      "reason": "Only 0.05 in. this week and none in 3 days; wide ranch trails are dry."
+      "reason": "0.05 in. this week, none in 3 days; soil dry."
     },
     {
       "station": "Barton Creek at Loop 360, Austin",
@@ -365,7 +365,7 @@
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Lakeway 2 E",

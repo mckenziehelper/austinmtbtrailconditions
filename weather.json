@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:15:01Z",
+  "updated": "2026-12-18T11:09:10Z",
   "source": "Open-Meteo",
   "results": [
     {
@@ -25,13 +25,13 @@
       "soilMoisture": 0.232,
       "soilMoisture1to3cm": 0.246,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.33,
+      "evaporationLast72h": 0.32,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
     {
       "trail": "South Austin Trail Network",
-      "soilMoisture": 0.164,
+      "soilMoisture": 0.165,
       "soilMoisture1to3cm": 0.198,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.35,
@@ -43,7 +43,7 @@
       "soilMoisture": 0.196,
       "soilMoisture1to3cm": 0.22,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.3,
+      "evaporationLast72h": 0.29,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
@@ -115,7 +115,7 @@
       "soilMoisture": 0.171,
       "soilMoisture1to3cm": 0.208,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.32,
+      "evaporationLast72h": 0.33,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
@@ -142,13 +142,13 @@
       "soilMoisture": 0.205,
       "soilMoisture1to3cm": 0.226,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.32,
+      "evaporationLast72h": 0.31,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
     {
       "trail": "Reimers Ranch",
-      "soilMoisture": 0.172,
+      "soilMoisture": 0.173,
       "soilMoisture1to3cm": 0.204,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,
@@ -160,7 +160,7 @@
       "soilMoisture": 0.232,
       "soilMoisture1to3cm": 0.242,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.28,
+      "evaporationLast72h": 0.29,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
@@ -176,7 +176,7 @@
     {
       "trail": "Spider Mountain",
       "soilMoisture": 0.164,
-      "soilMoisture1to3cm": 0.168,
+      "soilMoisture1to3cm": 0.169,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.31,
       "rainNext24h": 0.0,
@@ -211,8 +211,8 @@
     },
     {
       "trail": "Bauerle Ranch",
-      "soilMoisture": 0.183,
-      "soilMoisture1to3cm": 0.214,
+      "soilMoisture": 0.184,
+      "soilMoisture1to3cm": 0.213,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
@@ -229,7 +229,7 @@
     },
     {
       "trail": "Shaffer Bend",
-      "soilMoisture": 0.198,
+      "soilMoisture": 0.199,
       "soilMoisture1to3cm": 0.22,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.32,
