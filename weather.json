@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:08:57Z",
+  "updated": "2026-12-21T20:41:04Z",
   "source": "Open-Meteo",
   "results": [
     {
@@ -17,16 +17,16 @@
       "soilMoisture1to3cm": 0.204,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.03,
+      "rainNext24h": 0.02,
       "rainChance24h": 17
     },
     {
       "trail": "Walnut Creek",
       "soilMoisture": 0.207,
       "soilMoisture1to3cm": 0.223,
-      "rainLast72h": 0.02,
+      "rainLast72h": 0.04,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.0,
+      "rainNext24h": 0.03,
       "rainChance24h": 17
     },
     {
@@ -34,8 +34,8 @@
       "soilMoisture": 0.149,
       "soilMoisture1to3cm": 0.185,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.22,
-      "rainNext24h": 0.12,
+      "evaporationLast72h": 0.21,
+      "rainNext24h": 0.03,
       "rainChance24h": 11
     },
     {
@@ -53,7 +53,7 @@
       "soilMoisture1to3cm": 0.223,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.0,
+      "rainNext24h": 0.02,
       "rainChance24h": 9
     },
     {
@@ -70,7 +70,7 @@
       "soilMoisture": 0.162,
       "soilMoisture1to3cm": 0.193,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.24,
+      "evaporationLast72h": 0.23,
       "rainNext24h": 0.0,
       "rainChance24h": 15
     },
@@ -88,8 +88,8 @@
       "soilMoisture": 0.181,
       "soilMoisture1to3cm": 0.204,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.2,
-      "rainNext24h": 0.0,
+      "evaporationLast72h": 0.19,
+      "rainNext24h": 0.02,
       "rainChance24h": 8
     },
     {
@@ -107,7 +107,7 @@
       "soilMoisture1to3cm": 0.214,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.02,
+      "rainNext24h": 0.03,
       "rainChance24h": 9
     },
     {
@@ -142,8 +142,8 @@
       "soilMoisture": 0.182,
       "soilMoisture1to3cm": 0.204,
       "rainLast72h": 0.02,
-      "evaporationLast72h": 0.19,
-      "rainNext24h": 0.03,
+      "evaporationLast72h": 0.18,
+      "rainNext24h": 0.0,
       "rainChance24h": 17
     },
     {
@@ -168,9 +168,9 @@
       "trail": "Rocky Hill Ranch",
       "soilMoisture": 0.222,
       "soilMoisture1to3cm": 0.213,
-      "rainLast72h": 0.02,
+      "rainLast72h": 0.0,
       "evaporationLast72h": 0.18,
-      "rainNext24h": 0.04,
+      "rainNext24h": 0.03,
       "rainChance24h": 30
     },
     {
@@ -188,14 +188,14 @@
       "soilMoisture1to3cm": 0.223,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.0,
+      "rainNext24h": 0.02,
       "rainChance24h": 11
     },
     {
       "trail": "Forrest Creek Ranch",
       "soilMoisture": 0.191,
       "soilMoisture1to3cm": 0.206,
-      "rainLast72h": 0.04,
+      "rainLast72h": 0.0,
       "evaporationLast72h": 0.18,
       "rainNext24h": 0.0,
       "rainChance24h": 18
@@ -204,7 +204,7 @@
       "trail": "McKinney Roughs",
       "soilMoisture": 0.076,
       "soilMoisture1to3cm": 0.081,
-      "rainLast72h": 0.02,
+      "rainLast72h": 0.0,
       "evaporationLast72h": 0.18,
       "rainNext24h": 0.02,
       "rainChance24h": 20
@@ -223,7 +223,7 @@
       "soilMoisture": 0.136,
       "soilMoisture1to3cm": 0.181,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.24,
+      "evaporationLast72h": 0.23,
       "rainNext24h": 0.0,
       "rainChance24h": 23
     },

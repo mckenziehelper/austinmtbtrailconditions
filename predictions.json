@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:08:57Z",
+  "updated": "2026-12-21T20:41:04Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -239,7 +239,7 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
+      "temperature": "Warm",
       "soilMoisture": 0.199,
       "rainChance24h": 5,
       "source": "claude",
@@ -266,7 +266,7 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
+      "temperature": "Warm",
       "soilMoisture": 0.135,
       "rainChance24h": 4,
       "source": "claude",
@@ -466,7 +466,7 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Warm"
     }
   ]
 }
