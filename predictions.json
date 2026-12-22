@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:43:30Z",
+  "updated": "2026-12-22T15:54:56Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -10,7 +10,7 @@
       "soilMoisture": 0.183,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; slow-draining but not wet",
+      "reason": "No rain in a week; slow-draining but soil is dry.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -25,7 +25,7 @@
       "crossingStage": 1.69,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "Only 0.03 in. this week and soil is dry; rocky but not wet; creek not flowing",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -40,7 +40,7 @@
       "crossingStage": 0.03,
       "crossingFlow": null,
       "source": "claude",
-      "reason": "Only 0.06 in. this week and soil is dry; shaded but not wet; creek not flowing",
+      "reason": "0.06 in. in 72h; heavy shade but soil dry and creek not flowing.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -55,7 +55,7 @@
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "Only 0.03 in. this week and soil is dry; creek not flowing",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -68,7 +68,7 @@
       "soilMoisture": 0.183,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -83,7 +83,7 @@
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
       "source": "claude",
-      "reason": "Rule-based Wet from 0.02 in. trace rain; soil 0.22, dries fast, so Dry",
+      "reason": "0.02 in. this week; Bull Creek flow low at 1.6 cfs.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -98,7 +98,7 @@
       "crossingStage": 1.49,
       "crossingFlow": 1.64,
       "source": "claude",
-      "reason": "Only 0.06 in. this week and soil is dry; creek low (1.6 cfs)",
+      "reason": "0.02 in. this week; Bull Creek flow low at 1.6 cfs.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -111,7 +111,7 @@
       "soilMoisture": 0.176,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -124,7 +124,7 @@
       "soilMoisture": 0.191,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; shaded but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -137,19 +137,20 @@
       "soilMoisture": 0.191,
       "rainChance24h": 22,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
     {
       "trail": "Bluff Creek Ranch",
       "station": "Waldeck 1 SW",
-      "prediction": "Wet",
-      "isDry": false,
+      "prediction": "Dry",
+      "isDry": true,
       "temperature": "Mild",
       "soilMoisture": 0.208,
       "rainChance24h": 60,
-      "source": "rule",
+      "source": "claude",
+      "reason": "Only 0.07 in. this week; shaded but soil dry, so Dry despite rule-based Wet.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -162,7 +163,7 @@
       "soilMoisture": 0.211,
       "rainChance24h": 23,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -175,7 +176,7 @@
       "soilMoisture": 0.161,
       "rainChance24h": 18,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "closed",
       "statusNote": "Closed for hunting season; reopens Jan 1, 2027",
       "statusChecked": "2026-12-22T15:43:05Z"
@@ -189,7 +190,7 @@
       "soilMoisture": 0.183,
       "rainChance24h": 19,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -202,7 +203,7 @@
       "soilMoisture": 0.161,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -217,7 +218,7 @@
       "crossingStage": 4.65,
       "crossingFlow": 2.38,
       "source": "claude",
-      "reason": "Only 0.02 in. this week and soil is dry; creek low (2.4 cfs)",
+      "reason": "0.02 in. this week; creek flow only 2 cfs.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -230,7 +231,7 @@
       "soilMoisture": 0.164,
       "rainChance24h": 21,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -243,7 +244,7 @@
       "soilMoisture": 0.206,
       "rainChance24h": 14,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "closed",
       "statusNote": "Events only; day use ended Oct 2026",
       "statusChecked": "2026-12-22T15:43:05Z"
@@ -257,7 +258,7 @@
       "soilMoisture": 0.218,
       "rainChance24h": 57,
       "source": "claude",
-      "reason": "Only 0.06 in. this week and soil is dry; shaded but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -270,7 +271,7 @@
       "soilMoisture": 0.146,
       "rainChance24h": 13,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -283,7 +284,7 @@
       "soilMoisture": 0.223,
       "rainChance24h": 22,
       "source": "claude",
-      "reason": "Rule-based Wet from 0.02 in. trace rain; soil 0.22, dries fast, so Dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -296,7 +297,7 @@
       "soilMoisture": 0.205,
       "rainChance24h": 52,
       "source": "claude",
-      "reason": "Only 0.01 in. this week and soil is dry; shaded but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "caution",
       "statusNote": "Private; open ride days only \u2014 check FB group",
       "statusChecked": "2026-12-22T15:43:05Z"
@@ -310,7 +311,7 @@
       "soilMoisture": 0.094,
       "rainChance24h": 52,
       "source": "claude",
-      "reason": "Rule-based Wet from 0.06 in. trace rain; soil 0.08, dries fast, so Dry",
+      "reason": "0.06 in. this week and very dry soil.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -325,7 +326,7 @@
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
-      "reason": "Only 0.03 in. this week and soil is dry; slow-draining but not wet; creek not flowing",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -338,7 +339,7 @@
       "soilMoisture": 0.15,
       "rainChance24h": 20,
       "source": "claude",
-      "reason": "No rain this week and soil is dry; rocky but not wet",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },
@@ -351,7 +352,7 @@
       "soilMoisture": 0.185,
       "rainChance24h": 19,
       "source": "claude",
-      "reason": "No rain this week and soil is dry",
+      "reason": "No meaningful rain this week and soil moisture is low.",
       "status": "open",
       "statusChecked": "2026-12-22T15:43:05Z"
     },

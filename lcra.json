@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T15:43:30Z",
+  "updated": "2026-12-22T15:54:56Z",
   "results": [
     {
       "siteNumber": "120",
-      "dateTime": "2026-12-22T15:30:25Z",
+      "dateTime": "2026-12-22T15:45:28Z",
       "zoomLevel": "9",
       "agency": "COA",
       "siteName": "Teri Road near Nuckols Crossing",
@@ -33,12 +33,12 @@
       "rainfallYear": "30.72",
       "rainfallPrevYear": "22.88",
       "stage": "0.07",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "TNCT2"
     },
     {
       "siteNumber": "121",
-      "dateTime": "2026-12-22T15:30:14Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Waller Creek at E 45 Street",
@@ -68,12 +68,12 @@
       "rainfallYear": "26.96",
       "rainfallPrevYear": "28.52",
       "stage": "0.04",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.30",
       "nwsid": "WAFT2"
     },
     {
       "siteNumber": "122",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:10Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Blunn Creek at Stacy Park",
@@ -102,14 +102,14 @@
       "rainfallPrev3Month": "0.32",
       "rainfallYear": "29.40",
       "rainfallPrevYear": "23.80",
-      "stage": "1.13",
-      "flow": "3.01",
+      "stage": "1.12",
+      "flow": "2.85",
       "batteryVoltage": "12.80",
       "nwsid": "BNST2"
     },
     {
       "siteNumber": "123",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Comburg Dam",
@@ -138,13 +138,13 @@
       "rainfallPrev3Month": "1.04",
       "rainfallYear": "30.88",
       "rainfallPrevYear": "22.44",
-      "stage": "0.04",
-      "batteryVoltage": "13.20",
+      "stage": "0.03",
+      "batteryVoltage": "13.40",
       "nwsid": "COBT2"
     },
     {
       "siteNumber": "124",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Sunset Valley",
@@ -173,12 +173,12 @@
       "rainfallPrev3Month": "0.00",
       "rainfallYear": "28.36",
       "rainfallPrevYear": "24.72",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.30",
       "nwsid": "SSVT2"
     },
     {
       "siteNumber": "187",
-      "dateTime": "2026-12-22T15:30:11Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "13",
       "agency": "COA",
       "siteName": "Boggy Creek at E 51st Street",
@@ -208,12 +208,12 @@
       "rainfallYear": "25.84",
       "rainfallPrevYear": "31.00",
       "stage": "0.03",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "BOGT2"
     },
     {
       "siteNumber": "248",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:23Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Waller Creek at 23rd Street",
@@ -249,7 +249,7 @@
     },
     {
       "siteNumber": "267",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Great Northern Dam",
@@ -284,7 +284,7 @@
     },
     {
       "siteNumber": "505",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:11Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Maui Dam",
@@ -314,12 +314,12 @@
       "rainfallYear": "27.20",
       "rainfallPrevYear": "18.88",
       "stage": "0.10",
-      "batteryVoltage": "12.90",
+      "batteryVoltage": "13.00",
       "nwsid": "MUAT2"
     },
     {
       "siteNumber": "581",
-      "dateTime": "2026-12-22T15:30:23Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Metric Boulevard Dam",
@@ -349,12 +349,12 @@
       "rainfallYear": "23.80",
       "rainfallPrevYear": "22.88",
       "stage": "0.03",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.10",
       "nwsid": "MBDT2"
     },
     {
       "siteNumber": "700",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Westlake High School on Westbank Drive",
@@ -388,7 +388,7 @@
     },
     {
       "siteNumber": "726",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Tech Ridge Dam",
@@ -417,12 +417,12 @@
       "rainfallPrev3Month": "0.08",
       "rainfallYear": "28.52",
       "rainfallPrevYear": "25.20",
-      "batteryVoltage": "13.40",
+      "batteryVoltage": "13.50",
       "nwsid": "TKRT2"
     },
     {
       "siteNumber": "800",
-      "dateTime": "2026-12-22T15:30:22Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "West Bouldin Creek at 1301 Oltorf",
@@ -452,12 +452,12 @@
       "rainfallYear": "33.20",
       "rainfallPrevYear": "22.24",
       "stage": "0.02",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "AAOT2"
     },
     {
       "siteNumber": "810",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "St. Edwards Drive",
@@ -491,7 +491,7 @@
     },
     {
       "siteNumber": "820",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Country Club West Creek at E. Riverside Drive",
@@ -520,12 +520,12 @@
       "rainfallPrev3Month": "0.32",
       "rainfallYear": "29.08",
       "rainfallPrevYear": "25.16",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "AART2"
     },
     {
       "siteNumber": "830",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "3615 S IH 35",
@@ -554,12 +554,12 @@
       "rainfallPrev3Month": "0.16",
       "rainfallYear": "29.64",
       "rainfallPrevYear": "21.32",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "AATT2"
     },
     {
       "siteNumber": "840",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "3616 S 1st",
@@ -588,12 +588,12 @@
       "rainfallPrev3Month": "0.16",
       "rainfallYear": "30.92",
       "rainfallPrevYear": "21.28",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "AACT2"
     },
     {
       "siteNumber": "860",
-      "dateTime": "2026-12-22T15:30:23Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "East Bouldin Creek at Gillis Park",
@@ -628,7 +628,7 @@
     },
     {
       "siteNumber": "910",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "5100 South Congress",
@@ -657,12 +657,12 @@
       "rainfallPrev3Month": "0.36",
       "rainfallYear": "31.84",
       "rainfallPrevYear": "21.64",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "ATZT2"
     },
     {
       "siteNumber": "920",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Seminary Ridge",
@@ -692,12 +692,12 @@
       "rainfallYear": "27.40",
       "rainfallPrevYear": "20.56",
       "stage": "0.10",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "AAFT2"
     },
     {
       "siteNumber": "930",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Hot Springs Dam",
@@ -727,12 +727,12 @@
       "rainfallYear": "28.64",
       "rainfallPrevYear": "25.20",
       "stage": "0.04",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "HODT2"
     },
     {
       "siteNumber": "950",
-      "dateTime": "2026-12-22T15:30:14Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Williamson Creek at Emerald Forest Drive",
@@ -761,13 +761,13 @@
       "rainfallPrev3Month": "0.52",
       "rainfallYear": "32.12",
       "rainfallPrevYear": "21.52",
-      "stage": "0.18",
-      "batteryVoltage": "13.00",
+      "stage": "0.17",
+      "batteryVoltage": "13.20",
       "nwsid": "AAST2"
     },
     {
       "siteNumber": "1100",
-      "dateTime": "2026-12-22T15:30:26Z",
+      "dateTime": "2026-12-22T15:45:26Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Kincheon Branch and W. William Cannon",
@@ -797,12 +797,12 @@
       "rainfallYear": "27.08",
       "rainfallPrevYear": "23.12",
       "stage": "0.02",
-      "batteryVoltage": "12.80",
+      "batteryVoltage": "12.90",
       "nwsid": "AAJT2"
     },
     {
       "siteNumber": "1130",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Williamson Creek at Silvermine",
@@ -832,12 +832,12 @@
       "rainfallYear": "30.28",
       "rainfallPrevYear": "22.76",
       "stage": "0.03",
-      "batteryVoltage": "12.90",
+      "batteryVoltage": "13.00",
       "nwsid": "ARAT2"
     },
     {
       "siteNumber": "1140",
-      "dateTime": "2026-12-22T15:30:31Z",
+      "dateTime": "2026-12-22T15:45:30Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Oak Hill VFD on Thomas Springs Road",
@@ -866,12 +866,12 @@
       "rainfallPrev3Month": "0.04",
       "rainfallYear": "29.52",
       "rainfallPrevYear": "22.08",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.10",
       "nwsid": "AALT2"
     },
     {
       "siteNumber": "1150",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Mearns Meadow Dam",
@@ -906,7 +906,7 @@
     },
     {
       "siteNumber": "1180",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "FM Highway 1826",
@@ -935,12 +935,12 @@
       "rainfallPrev3Month": "0.20",
       "rainfallYear": "28.92",
       "rainfallPrevYear": "24.32",
-      "batteryVoltage": "12.90",
+      "batteryVoltage": "13.00",
       "nwsid": "AWAT2"
     },
     {
       "siteNumber": "1190",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Escarpment Boulevard",
@@ -969,12 +969,12 @@
       "rainfallPrev3Month": "0.84",
       "rainfallYear": "28.88",
       "rainfallPrevYear": "25.44",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "13.20",
       "nwsid": "AAPT2"
     },
     {
       "siteNumber": "1410",
-      "dateTime": "2026-12-22T15:30:19Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "agency": "COA",
       "siteName": "Carson Creek at Posten Lane",
       "latitude": "30.214333",
@@ -1003,13 +1003,13 @@
       "rainfallYear": "31.08",
       "rainfallPrevYear": "26.52",
       "stage": "0.32",
-      "flow": "14.26",
-      "batteryVoltage": "13.10",
+      "flow": "14.64",
+      "batteryVoltage": "13.20",
       "nwsid": "ARBT2"
     },
     {
       "siteNumber": "1820",
-      "dateTime": "2026-12-22T15:30:11Z",
+      "dateTime": "2026-12-22T15:45:11Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Lake Creek and Lakecreek Parkway",
@@ -1043,7 +1043,7 @@
     },
     {
       "siteNumber": "1930",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Josh Ridge Parkway",
@@ -1072,12 +1072,12 @@
       "rainfallPrev3Month": "0.36",
       "rainfallYear": "25.28",
       "rainfallPrevYear": "24.92",
-      "batteryVoltage": "13.40",
+      "batteryVoltage": "13.50",
       "nwsid": "JRPT2"
     },
     {
       "siteNumber": "1940",
-      "dateTime": "2026-12-22T15:30:10Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "agency": "COA",
       "siteName": "Harris Branch @ Old Gregg Lane",
       "latitude": "30.396944",
@@ -1105,13 +1105,13 @@
       "rainfallPrev3Month": "0.20",
       "rainfallYear": "28.36",
       "rainfallPrevYear": "6.00",
-      "stage": "0.11",
-      "batteryVoltage": "12.70",
+      "stage": "0.12",
+      "batteryVoltage": "12.80",
       "nwsid": "#1940"
     },
     {
       "siteNumber": "2030",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Blue Goose Road",
@@ -1140,12 +1140,12 @@
       "rainfallPrev3Month": "0.64",
       "rainfallYear": "27.36",
       "rainfallPrevYear": "24.56",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "AZGT2"
     },
     {
       "siteNumber": "2060",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Walnut Creek at Metric Boulevard",
@@ -1180,7 +1180,7 @@
     },
     {
       "siteNumber": "2070",
-      "dateTime": "2026-12-22T15:30:09Z",
+      "dateTime": "2026-12-22T15:45:09Z",
       "zoomLevel": "6",
       "agency": "COA",
       "siteName": "Walnut Creek at Oak Creek Drive",
@@ -1215,7 +1215,7 @@
     },
     {
       "siteNumber": "2080",
-      "dateTime": "2026-12-22T15:30:14Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Walnut Creek near MOPAC",
@@ -1245,12 +1245,12 @@
       "rainfallYear": "26.64",
       "rainfallPrevYear": "22.56",
       "stage": "0.00",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.30",
       "nwsid": "AZKT2"
     },
     {
       "siteNumber": "2100",
-      "dateTime": "2026-12-22T15:30:14Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Fire Station No. 25",
@@ -1284,7 +1284,7 @@
     },
     {
       "siteNumber": "2140",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:14Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Corpus Christi Drive",
@@ -1318,7 +1318,7 @@
     },
     {
       "siteNumber": "2150",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Pond G Dam",
@@ -1353,7 +1353,7 @@
     },
     {
       "siteNumber": "2200",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Fire Station no. 23",
@@ -1382,12 +1382,12 @@
       "rainfallPrev3Month": "0.36",
       "rainfallYear": "27.96",
       "rainfallPrevYear": "29.48",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.10",
       "nwsid": "AZPT2"
     },
     {
       "siteNumber": "2210",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Little Walnut Creek at Dottie Jordan Park",
@@ -1422,7 +1422,7 @@
     },
     {
       "siteNumber": "2220",
-      "dateTime": "2026-12-22T15:30:14Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Little Walnut Creek at Georgian Drive",
@@ -1451,12 +1451,12 @@
       "rainfallPrev3Month": "0.44",
       "rainfallYear": "26.24",
       "rainfallPrevYear": "27.04",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "12.90",
       "nwsid": "AZRT2"
     },
     {
       "siteNumber": "2240",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Little Walnut Creek at Cameron Road",
@@ -1486,12 +1486,12 @@
       "rainfallYear": "26.72",
       "rainfallPrevYear": "29.08",
       "stage": "0.34",
-      "batteryVoltage": "13.30",
+      "batteryVoltage": "13.20",
       "nwsid": "AZTT2"
     },
     {
       "siteNumber": "2300",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "13",
       "agency": "COA",
       "siteName": "Little Walnut Creek at Rutland Drive",
@@ -1504,7 +1504,7 @@
     },
     {
       "siteNumber": "2320",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Parkfield Drive",
@@ -1538,7 +1538,7 @@
     },
     {
       "siteNumber": "2340",
-      "dateTime": "2026-12-22T15:30:20Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Little Walnut Creek at Golden Meadow Drive",
@@ -1568,12 +1568,12 @@
       "rainfallYear": "25.80",
       "rainfallPrevYear": "22.96",
       "stage": "0.08",
-      "batteryVoltage": "13.20",
+      "batteryVoltage": "13.10",
       "nwsid": "AZWT2"
     },
     {
       "siteNumber": "2350",
-      "dateTime": "2026-12-22T15:30:10Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Auburndale Dam",
@@ -1586,7 +1586,7 @@
     },
     {
       "siteNumber": "2360",
-      "dateTime": "2026-12-22T15:30:21Z",
+      "dateTime": "2026-12-22T15:45:22Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Bartholomew Dam",
@@ -1621,7 +1621,7 @@
     },
     {
       "siteNumber": "2380",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:11Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "W 12th Street",
@@ -1655,7 +1655,7 @@
     },
     {
       "siteNumber": "2400",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:14Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Shoal Creek at W 45th Street",
@@ -1690,7 +1690,7 @@
     },
     {
       "siteNumber": "2410",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Hancock Branch at Arroyo Seca",
@@ -1725,7 +1725,7 @@
     },
     {
       "siteNumber": "2510",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:22Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Shoal Creek at Shoal Creek Boulevard",
@@ -1760,7 +1760,7 @@
     },
     {
       "siteNumber": "2520",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Shoal Creek at Foster Lane",
@@ -1795,7 +1795,7 @@
     },
     {
       "siteNumber": "2540",
-      "dateTime": "2026-12-22T15:30:18Z",
+      "dateTime": "2026-12-22T15:45:25Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Woodhollow Dam",
@@ -1829,7 +1829,7 @@
     },
     {
       "siteNumber": "2550",
-      "dateTime": "2026-12-22T15:30:18Z",
+      "dateTime": "2026-12-22T15:45:14Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "ZK Dam",
@@ -1863,7 +1863,7 @@
     },
     {
       "siteNumber": "2580",
-      "dateTime": "2026-12-22T15:30:19Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "agency": "COA",
       "siteName": "Grover Tributary at Joe Sayers Avenue",
       "latitude": "30.330222",
@@ -1891,14 +1891,14 @@
       "rainfallPrev3Month": "0.16",
       "rainfallYear": "25.52",
       "rainfallPrevYear": "26.04",
-      "stage": "0.11",
-      "flow": "1.76",
-      "batteryVoltage": "13.10",
+      "stage": "0.10",
+      "flow": "1.49",
+      "batteryVoltage": "13.20",
       "nwsid": "AGTT2"
     },
     {
       "siteNumber": "2730",
-      "dateTime": "2026-12-22T15:30:31Z",
+      "dateTime": "2026-12-22T15:45:29Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Barton Creek Boulevard",
@@ -1932,7 +1932,7 @@
     },
     {
       "siteNumber": "2750",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "7",
       "agency": "COA",
       "siteName": "Slaughter Creek at Brodie Lane",
@@ -1962,12 +1962,12 @@
       "rainfallYear": "27.52",
       "rainfallPrevYear": "22.56",
       "stage": "0.00",
-      "batteryVoltage": "12.60",
+      "batteryVoltage": "12.70",
       "nwsid": "AWMT2"
     },
     {
       "siteNumber": "2760",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Tanglewood Dam",
@@ -1997,12 +1997,12 @@
       "rainfallYear": "29.36",
       "rainfallPrevYear": "21.32",
       "stage": "0.12",
-      "batteryVoltage": "12.80",
+      "batteryVoltage": "13.00",
       "nwsid": "ARFT2"
     },
     {
       "siteNumber": "2780",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Dick Nichols Dam",
@@ -2032,12 +2032,12 @@
       "rainfallYear": "27.36",
       "rainfallPrevYear": "22.92",
       "stage": "0.07",
-      "batteryVoltage": "12.90",
+      "batteryVoltage": "13.00",
       "nwsid": "DNDT2"
     },
     {
       "siteNumber": "2800",
-      "dateTime": "2026-12-22T15:30:19Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "E William Cannon Wet Pond",
@@ -2066,12 +2066,12 @@
       "rainfallPrev3Month": "1.00",
       "rainfallYear": "30.80",
       "rainfallPrevYear": "22.64",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.30",
       "nwsid": "ARIT2"
     },
     {
       "siteNumber": "2820",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "agency": "COA",
       "siteName": "Fire Station No. 53",
       "latitude": "30.144333",
@@ -2099,11 +2099,11 @@
       "rainfallPrev3Month": "0.36",
       "rainfallYear": "28.08",
       "rainfallPrevYear": "21.92",
-      "batteryVoltage": "13.10"
+      "batteryVoltage": "13.30"
     },
     {
       "siteNumber": "2840",
-      "dateTime": "2026-12-22T15:30:25Z",
+      "dateTime": "2026-12-22T15:45:20Z",
       "agency": "COA",
       "siteName": "Fire Station No. 49",
       "latitude": "30.143611",
@@ -2131,11 +2131,11 @@
       "rainfallPrev3Month": "0.12",
       "rainfallYear": "27.84",
       "rainfallPrevYear": "17.56",
-      "batteryVoltage": "13.00"
+      "batteryVoltage": "13.10"
     },
     {
       "siteNumber": "2910",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Hornsby Bend WWTP",
@@ -2164,12 +2164,12 @@
       "rainfallPrev3Month": "0.20",
       "rainfallYear": "29.88",
       "rainfallPrevYear": "24.04",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "ARJT2"
     },
     {
       "siteNumber": "3000",
-      "dateTime": "2026-12-22T15:30:21Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Waller Creek at E 12th Street",
@@ -2198,12 +2198,12 @@
       "rainfallPrev3Month": "0.20",
       "rainfallYear": "28.20",
       "rainfallPrevYear": "22.00",
-      "batteryVoltage": "12.60",
+      "batteryVoltage": "12.70",
       "nwsid": "AWPT2"
     },
     {
       "siteNumber": "3120",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Waller Creek at W Koenig Street",
@@ -2237,7 +2237,7 @@
     },
     {
       "siteNumber": "3130",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Waller Creek at Hemphill Park",
@@ -2266,12 +2266,12 @@
       "rainfallPrev3Month": "0.16",
       "rainfallYear": "29.76",
       "rainfallPrevYear": "26.96",
-      "batteryVoltage": "13.00",
+      "batteryVoltage": "12.90",
       "nwsid": "ALJT2"
     },
     {
       "siteNumber": "3200",
-      "dateTime": "2026-12-22T15:30:21Z",
+      "dateTime": "2026-12-22T15:45:25Z",
       "zoomLevel": "10",
       "agency": "COA",
       "siteName": "Tannehill Branch at Oak Springs Drive",
@@ -2306,7 +2306,7 @@
     },
     {
       "siteNumber": "3310",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "11",
       "agency": "COA",
       "siteName": "Fort Branch at Webberville",
@@ -2336,12 +2336,12 @@
       "rainfallYear": "26.64",
       "rainfallPrevYear": "31.40",
       "stage": "0.02",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "AWZT2"
     },
     {
       "siteNumber": "3320",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:15Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Fort Branch at Berkman",
@@ -2370,13 +2370,13 @@
       "rainfallPrev3Month": "0.44",
       "rainfallYear": "26.64",
       "rainfallPrevYear": "29.48",
-      "stage": "0.05",
-      "batteryVoltage": "13.00",
+      "stage": "0.06",
+      "batteryVoltage": "13.10",
       "nwsid": "ALMT2"
     },
     {
       "siteNumber": "3340",
-      "dateTime": "2026-12-22T15:30:11Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "13",
       "agency": "COA",
       "siteName": "Fort Branch at Manor Road",
@@ -2410,7 +2410,7 @@
     },
     {
       "siteNumber": "3400",
-      "dateTime": "2026-12-22T15:30:11Z",
+      "dateTime": "2026-12-22T15:45:12Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Webberville Road",
@@ -2439,12 +2439,12 @@
       "rainfallPrev3Month": "0.20",
       "rainfallYear": "26.28",
       "rainfallPrevYear": "27.00",
-      "batteryVoltage": "12.80",
+      "batteryVoltage": "12.90",
       "nwsid": "ALQT2"
     },
     {
       "siteNumber": "3600",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Canyon Vista School",
@@ -2478,7 +2478,7 @@
     },
     {
       "siteNumber": "3610",
-      "dateTime": "2026-12-22T15:30:15Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "River Place Drive",
@@ -2512,7 +2512,7 @@
     },
     {
       "siteNumber": "3620",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:14Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Fathom Drive",
@@ -2541,12 +2541,12 @@
       "rainfallPrev3Month": "0.04",
       "rainfallYear": "31.16",
       "rainfallPrevYear": "23.76",
-      "batteryVoltage": "13.40",
+      "batteryVoltage": "13.50",
       "nwsid": "ALZT2"
     },
     {
       "siteNumber": "3630",
-      "dateTime": "2026-12-22T15:30:12Z",
+      "dateTime": "2026-12-22T15:45:13Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Floral Park Drive",
@@ -2575,12 +2575,12 @@
       "rainfallPrev3Month": "0.00",
       "rainfallYear": "29.36",
       "rainfallPrevYear": "23.56",
-      "batteryVoltage": "13.40",
+      "batteryVoltage": "13.50",
       "nwsid": "AFAT2"
     },
     {
       "siteNumber": "3650",
-      "dateTime": "2026-12-22T15:30:24Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Bull Creek Dam",
@@ -2609,12 +2609,12 @@
       "rainfallPrev3Month": "0.00",
       "rainfallYear": "29.88",
       "rainfallPrevYear": "24.60",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "ARKT2"
     },
     {
       "siteNumber": "3670",
-      "dateTime": "2026-12-22T15:30:21Z",
+      "dateTime": "2026-12-22T15:45:22Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Waldon Drive Dam",
@@ -2622,12 +2622,12 @@
       "longitude": "-97.787981",
       "siteType": "river",
       "stage": "0.02",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.20",
       "nwsid": "WDDT2"
     },
     {
       "siteNumber": "5000",
-      "dateTime": "2026-12-22T15:30:16Z",
+      "dateTime": "2026-12-22T15:45:16Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Decker Power Plant",
@@ -2661,7 +2661,7 @@
     },
     {
       "siteNumber": "5750",
-      "dateTime": "2026-12-22T15:30:17Z",
+      "dateTime": "2026-12-22T15:45:18Z",
       "zoomLevel": "10",
       "agency": "COA",
       "siteName": "Evelyn Drive",
@@ -2682,7 +2682,7 @@
       "rainfall4Days": "0.00",
       "rainfall5Days": "0.00",
       "rainfall1Week": "0.00",
-      "rainfall2Weeks": "0.24",
+      "rainfall2Weeks": "0.20",
       "rainfall30Days": "0.24",
       "rainfallMonth": "0.24",
       "rainfallPrevMonth": "3.12",
@@ -2690,12 +2690,12 @@
       "rainfallPrev3Month": "0.60",
       "rainfallYear": "28.96",
       "rainfallPrevYear": "17.12",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.40",
       "nwsid": "ADET2"
     },
     {
       "siteNumber": "5800",
-      "dateTime": "2026-12-22T15:30:13Z",
+      "dateTime": "2026-12-22T15:45:19Z",
       "zoomLevel": "12",
       "agency": "COA",
       "siteName": "Del Valle High School",
@@ -2724,12 +2724,12 @@
       "rainfallPrev3Month": "0.00",
       "rainfallYear": "25.92",
       "rainfallPrevYear": "22.16",
-      "batteryVoltage": "13.10",
+      "batteryVoltage": "13.30",
       "nwsid": "AMHT2"
     },
     {
       "siteNumber": "1090",
-      "dateTime": "2026-12-22T15:40:07Z",
+      "dateTime": "2026-12-22T15:46:31.08Z",
       "zoomLevel": "8",
       "agency": "LCRA",
       "siteName": "Millersview 7 WSW",
@@ -2851,7 +2851,6 @@
       "siteType": "rain",
       "temperature": "55.40",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -3112,7 +3111,6 @@
       "siteType": "rain",
       "temperature": "53.40",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -3221,7 +3219,6 @@
       "siteType": "rain",
       "temperature": "55.80",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -3372,7 +3369,6 @@
       "siteType": "rain",
       "temperature": "55.90",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -3643,14 +3639,14 @@
     },
     {
       "siteNumber": "1531",
-      "dateTime": "2026-12-22T15:30:00Z",
+      "dateTime": "2026-12-22T15:45:00Z",
       "agency": "LCRA",
       "siteName": "San Saba River near Hext",
       "latitude": "30.90611",
       "longitude": "-99.52222",
       "siteType": "river",
-      "waterTemperature": "11.60",
-      "batteryVoltage": "13.72"
+      "waterTemperature": "11.70",
+      "batteryVoltage": "13.68"
     },
     {
       "siteNumber": "1532",
@@ -5068,16 +5064,16 @@
     },
     {
       "siteNumber": "1995",
-      "dateTime": "2026-12-22T15:40:22Z",
+      "dateTime": "2026-12-22T15:50:15Z",
       "zoomLevel": "6",
       "agency": "LCRA",
       "siteName": "Buchanan Dam <br />(Lake Buchanan)",
       "latitude": "30.751250",
       "longitude": "-98.418350",
       "siteType": "dam",
-      "head": "1018.62",
-      "tail": "887.20",
-      "batteryVoltage": "13.43",
+      "head": "1018.63",
+      "tail": "887.23",
+      "batteryVoltage": "13.42",
       "nwsid": "BUDT2"
     },
     {
@@ -5106,7 +5102,7 @@
     },
     {
       "siteNumber": "1999",
-      "dateTime": "2026-12-22T15:40:18Z",
+      "dateTime": "2026-12-22T15:50:11Z",
       "zoomLevel": "10",
       "agency": "LCRA",
       "siteName": "Inks Dam <br />(Inks Lake)",
@@ -5114,19 +5110,19 @@
       "longitude": "-98.385160",
       "siteType": "dam",
       "head": "887.15",
-      "tail": "825.09",
+      "tail": "825.08",
       "batteryVoltage": "13.76",
       "nwsid": "IKLT2"
     },
     {
       "siteNumber": "2000",
-      "dateTime": "2026-12-22T15:40:18Z",
+      "dateTime": "2026-12-22T15:50:11Z",
       "agency": "LCRA",
       "siteName": "Inks Dam Backup",
       "latitude": "30.73162",
       "longitude": "-98.38516",
       "siteType": "damB",
-      "batteryVoltage": "13.43"
+      "batteryVoltage": "13.03"
     },
     {
       "siteNumber": "2029",
@@ -5214,7 +5210,6 @@
       "siteType": "rain",
       "temperature": "56.70",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -5392,7 +5387,7 @@
     },
     {
       "siteNumber": "2193",
-      "dateTime": "2026-12-22T15:25:00Z",
+      "dateTime": "2026-12-22T15:40:00Z",
       "zoomLevel": "10",
       "agency": "LCRA",
       "siteName": "North Llano River near Junction",
@@ -5539,7 +5534,7 @@
     },
     {
       "siteNumber": "2268",
-      "dateTime": "2026-12-22T15:40:37Z",
+      "dateTime": "2026-12-22T15:45:00Z",
       "zoomLevel": "7",
       "agency": "LCRA",
       "siteName": "South Llano River at Telegraph",
@@ -5578,7 +5573,7 @@
     },
     {
       "siteNumber": "2306",
-      "dateTime": "2026-12-22T15:40:21Z",
+      "dateTime": "2026-12-22T15:45:00Z",
       "zoomLevel": "6",
       "agency": "LCRA",
       "siteName": "Llano River near Junction",
@@ -7799,15 +7794,15 @@
     },
     {
       "siteNumber": "2958",
-      "dateTime": "2026-12-22T15:40:37Z",
+      "dateTime": "2026-12-22T15:50:27Z",
       "zoomLevel": "7",
       "agency": "LCRA",
       "siteName": "Wirtz Dam <br />(Lake LBJ)",
       "latitude": "30.556240",
       "longitude": "-98.338520",
       "siteType": "dam",
-      "head": "824.64",
-      "tail": "737.31",
+      "head": "824.63",
+      "tail": "737.22",
       "batteryVoltage": "13.97",
       "nwsid": "GPLT2"
     },
@@ -8003,27 +7998,27 @@
     },
     {
       "siteNumber": "2999",
-      "dateTime": "2026-12-22T15:40:30Z",
+      "dateTime": "2026-12-22T15:50:22Z",
       "zoomLevel": "10",
       "agency": "LCRA",
       "siteName": "Starcke Dam <br />(Lake Marble Falls)",
       "latitude": "30.555910",
       "longitude": "-98.257250",
       "siteType": "dam",
-      "head": "736.66",
-      "tail": "680.75",
+      "head": "736.65",
+      "tail": "680.71",
       "batteryVoltage": "13.68",
       "nwsid": "MFDT2"
     },
     {
       "siteNumber": "3000",
-      "dateTime": "2026-12-22T15:40:30Z",
+      "dateTime": "2026-12-22T15:50:22Z",
       "agency": "LCRA",
       "siteName": "Starcke Dam Backup",
       "latitude": "30.555910",
       "longitude": "-98.257250",
       "siteType": "damB",
-      "batteryVoltage": "12.97",
+      "batteryVoltage": "12.96",
       "nwsid": "MFDT2"
     },
     {
@@ -9590,7 +9585,7 @@
     },
     {
       "siteNumber": "3962",
-      "dateTime": "2026-12-22T15:40:26Z",
+      "dateTime": "2026-12-22T15:50:18Z",
       "zoomLevel": "6",
       "agency": "LCRA",
       "siteName": "Mansfield Dam Backup",
@@ -9601,16 +9596,16 @@
     },
     {
       "siteNumber": "3963",
-      "dateTime": "2026-12-22T15:40:26Z",
+      "dateTime": "2026-12-22T15:50:18Z",
       "zoomLevel": "6",
       "agency": "LCRA",
       "siteName": "Mansfield Dam <br />(Lake Travis)",
       "latitude": "30.391050",
       "longitude": "-97.906580",
       "siteType": "dam",
-      "head": "680.54",
-      "tail": "492.11",
-      "batteryVoltage": "13.33",
+      "head": "680.57",
+      "tail": "492.10",
+      "batteryVoltage": "13.32",
       "nwsid": "MSDT2"
     },
     {
@@ -9855,17 +9850,17 @@
     },
     {
       "siteNumber": "3998",
-      "dateTime": "2026-12-22T15:40:33Z",
+      "dateTime": "2026-12-22T15:50:25Z",
       "agency": "LCRA",
       "siteName": "Tom Miller Dam Backup",
       "latitude": "30.294070",
       "longitude": "-97.785120",
       "siteType": "damB",
-      "batteryVoltage": "12.89"
+      "batteryVoltage": "12.94"
     },
     {
       "siteNumber": "3999",
-      "dateTime": "2026-12-22T15:40:33Z",
+      "dateTime": "2026-12-22T15:50:25Z",
       "zoomLevel": "8",
       "agency": "LCRA",
       "siteName": "Tom Miller Dam <br />(Lake Austin)",
@@ -9873,8 +9868,8 @@
       "longitude": "-97.785120",
       "siteType": "dam",
       "head": "492.17",
-      "tail": "428.22",
-      "batteryVoltage": "13.41",
+      "tail": "428.24",
+      "batteryVoltage": "13.42",
       "nwsid": "ALKT2"
     },
     {
@@ -12340,7 +12335,6 @@
       "siteType": "rain",
       "temperature": "65.90",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.01",
@@ -12348,7 +12342,7 @@
       "rainfall12Hours": "0.01",
       "rainfallToday": "0.01",
       "rainfall1Day": "0.02",
-      "rainfall2Days": "0.76",
+      "rainfall2Days": "0.71",
       "rainfall3Days": "0.82",
       "rainfall4Days": "0.82",
       "rainfall5Days": "0.82",
@@ -12380,7 +12374,7 @@
     },
     {
       "siteNumber": "08105886",
-      "dateTime": "2026-12-22T15:20:00Z",
+      "dateTime": "2026-12-22T15:35:00Z",
       "agency": "USGS",
       "siteName": "Lake Ck at Lake Ck Pkwy nr Austin, TX",
       "latitude": "30.465556",
@@ -12416,13 +12410,15 @@
     },
     {
       "siteNumber": "08145000",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Brady Ck at Brady, TX",
       "latitude": "31.138224",
       "longitude": "-99.335055",
       "siteType": "ST",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12438,24 +12434,23 @@
       "stage": "6.55",
       "flow": "0.00",
       "isLCRA": "1",
-      "nwsid": "BRAT2",
-      "isStale": true
+      "nwsid": "BRAT2"
     },
     {
       "siteNumber": "08149900",
-      "dateTime": "2026-12-22T15:25:00Z",
+      "dateTime": "2026-12-22T15:40:00Z",
       "agency": "USGS",
       "siteName": "S Llano Rv at Flat Rock Ln at Junction, TX",
       "latitude": "30.479014",
       "longitude": "-99.778039",
       "siteType": "ST",
-      "stage": "2.63",
-      "flow": "160.00",
+      "stage": "2.64",
+      "flow": "161.00",
       "nwsid": "JSLT2"
     },
     {
       "siteNumber": "08155240",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Barton Ck at Lost Ck Blvd nr Austin, TX",
       "latitude": "30.274096",
@@ -12479,14 +12474,14 @@
     },
     {
       "siteNumber": "08155541",
-      "dateTime": "2026-12-22T15:20:00Z",
+      "dateTime": "2026-12-22T15:35:00Z",
       "agency": "USGS",
       "siteName": "W Bouldin Ck at Oltorf Rd, Austin, TX",
       "latitude": "30.246667",
       "longitude": "-97.769167",
       "siteType": "ST",
-      "stage": "1.54",
-      "flow": "0.28",
+      "stage": "1.53",
+      "flow": "0.22",
       "nwsid": "ORBT2"
     },
     {
@@ -12517,20 +12512,19 @@
     },
     {
       "siteNumber": "08157540",
-      "dateTime": "2026-12-22T14:35:00Z",
+      "dateTime": "2026-12-22T15:35:00Z",
       "agency": "USGS",
       "siteName": "Waller Ck at Red River St, Austin, TX",
       "latitude": "30.271628",
       "longitude": "-97.735558",
       "siteType": "ST",
-      "stage": "3.41",
-      "flow": "9.77",
-      "nwsid": "WART2",
-      "isStale": true
+      "stage": "3.42",
+      "flow": "10.10",
+      "nwsid": "WART2"
     },
     {
       "siteNumber": "08158030",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Boggy Ck at Manor Rd, Austin, TX",
       "latitude": "30.286111",
@@ -12542,19 +12536,19 @@
     },
     {
       "siteNumber": "08158035",
-      "dateTime": "2026-12-22T15:20:00Z",
+      "dateTime": "2026-12-22T15:35:00Z",
       "agency": "USGS",
       "siteName": "Boggy Ck at Webberville Rd, Austin, TX",
       "latitude": "30.263056",
       "longitude": "-97.712500",
       "siteType": "ST",
-      "stage": "0.73",
-      "flow": "0.92",
+      "stage": "0.74",
+      "flow": "1.05",
       "nwsid": "BCWT2"
     },
     {
       "siteNumber": "08158045",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Ft Br Boggy Ck at Manor Rd, Austin, TX",
       "latitude": "30.300556",
@@ -12565,19 +12559,19 @@
     },
     {
       "siteNumber": "08158200",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Walnut Ck at Dessau Rd, Austin, TX",
       "latitude": "30.375205",
       "longitude": "-97.660560",
       "siteType": "ST",
-      "stage": "5.79",
-      "flow": "0.98",
+      "stage": "5.78",
+      "flow": "0.82",
       "nwsid": "WADT2"
     },
     {
       "siteNumber": "08158380",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Little Walnut Ck at Georgian Dr, Austin, TX",
       "latitude": "30.354372",
@@ -12589,19 +12583,19 @@
     },
     {
       "siteNumber": "08158700",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Onion Ck nr Driftwood, TX",
       "latitude": "30.082989",
       "longitude": "-98.007786",
       "siteType": "ST",
-      "stage": "1.69",
+      "stage": "1.70",
       "flow": "0.00",
       "nwsid": "DRWT2"
     },
     {
       "siteNumber": "08158810",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Bear Ck bl FM 1826 nr Driftwood, TX",
       "latitude": "30.155487",
@@ -12625,7 +12619,7 @@
     },
     {
       "siteNumber": "08158840",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Slaughter Ck at FM 1826 nr Austin, TX",
       "latitude": "30.209097",
@@ -12649,7 +12643,7 @@
     },
     {
       "siteNumber": "08158927",
-      "dateTime": "2026-12-22T15:10:00Z",
+      "dateTime": "2026-12-22T15:25:00Z",
       "agency": "USGS",
       "siteName": "Kincheon Br at William Cannon Blvd, Austin, TX",
       "latitude": "30.212472",
@@ -12662,7 +12656,7 @@
     },
     {
       "siteNumber": "08158930",
-      "dateTime": "2026-12-22T14:25:00Z",
+      "dateTime": "2026-12-22T15:25:00Z",
       "agency": "USGS",
       "siteName": "Williamson Ck at Manchaca Rd, Austin, TX",
       "latitude": "30.221321",
@@ -12670,30 +12664,31 @@
       "siteType": "ST",
       "stage": "1.90",
       "flow": "0.00",
-      "nwsid": "AAIT2",
-      "isStale": true
+      "nwsid": "AAIT2"
     },
     {
       "siteNumber": "08158970",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Williamson Ck at Jimmy Clay Rd, Austin, TX",
       "latitude": "30.189378",
       "longitude": "-97.732504",
       "siteType": "ST",
-      "stage": "4.94",
+      "stage": "4.95",
       "flow": "0.00",
       "nwsid": "WJCT2"
     },
     {
       "siteNumber": "08159105",
-      "dateTime": "2026-12-22T14:25:00Z",
+      "dateTime": "2026-12-22T15:25:00Z",
       "agency": "USGS",
       "siteName": "Eastern Trib to Dry Ck nr Del Valle, TX",
       "latitude": "30.176600",
       "longitude": "-97.586900",
       "siteType": "ST",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12706,9 +12701,8 @@
       "rainfall5Days": "0.01",
       "rainfall1Week": "0.01",
       "rainfall2Weeks": "0.14",
-      "stage": "10.26",
-      "flow": "0.00",
-      "isStale": true
+      "stage": "10.27",
+      "flow": "0.00"
     },
     {
       "siteNumber": "08159110",
@@ -12719,7 +12713,6 @@
       "longitude": "-97.602400",
       "siteType": "ST",
       "rainfallRecent": "0.00",
-      "rainfall30Minute": "0.00",
       "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
@@ -12738,13 +12731,15 @@
     },
     {
       "siteNumber": "08159250",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Maha Ck at Von Quintus Rd nr Del Valle, TX",
       "latitude": "30.094500",
       "longitude": "-97.659400",
       "siteType": "ST",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12758,20 +12753,18 @@
       "rainfall1Week": "0.01",
       "rainfall2Weeks": "0.19",
       "stage": "6.53",
-      "flow": "0.00",
-      "isStale": true
+      "flow": "0.00"
     },
     {
       "siteNumber": "08162600",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "agency": "USGS",
       "siteName": "Tres Palacios Rv nr Midfield, TX",
       "latitude": "28.928038",
       "longitude": "-96.171075",
       "siteType": "ST",
-      "stage": "3.97",
-      "flow": "47.90",
-      "isStale": true
+      "stage": "3.94",
+      "flow": "46.50"
     },
     {
       "siteNumber": "08170860",
@@ -12814,7 +12807,7 @@
     },
     {
       "siteNumber": "08143000",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "7",
       "agency": "USGS",
       "siteName": "Lk Brownwood nr Brownwood, TX",
@@ -12822,6 +12815,8 @@
       "longitude": "-99.003942",
       "siteType": "LK",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12834,9 +12829,8 @@
       "rainfall5Days": "0.00",
       "rainfall1Week": "0.00",
       "rainfall2Weeks": "0.00",
-      "stage": "1422.39",
-      "nwsid": "LBWT2",
-      "isStale": true
+      "stage": "1422.40",
+      "nwsid": "LBWT2"
     },
     {
       "siteNumber": "08143600",
@@ -12856,7 +12850,7 @@
     },
     {
       "siteNumber": "08117500",
-      "dateTime": "2026-12-22T14:15:00Z",
+      "dateTime": "2026-12-22T15:15:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "San Bernard Rv nr Boling, TX",
@@ -12865,8 +12859,7 @@
       "siteType": "ST",
       "stage": "4.52",
       "flow": "131.00",
-      "nwsid": "BOLT2",
-      "isStale": true
+      "nwsid": "BOLT2"
     },
     {
       "siteNumber": "08117705",
@@ -12878,7 +12871,8 @@
       "longitude": "-95.676667",
       "siteType": "ST",
       "stage": "0.59",
-      "flow": "397.00"
+      "flow": "397.00",
+      "isStale": true
     },
     {
       "siteNumber": "08140700",
@@ -12890,11 +12884,12 @@
       "longitude": "-99.130338",
       "siteType": "ST",
       "stage": "2.88",
-      "nwsid": "CUTT2"
+      "nwsid": "CUTT2",
+      "isStale": true
     },
     {
       "siteNumber": "08140770",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "Lk Coleman nr Novice, TX",
@@ -12902,6 +12897,8 @@
       "longitude": "-99.465347",
       "siteType": "LK",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12914,25 +12911,23 @@
       "rainfall5Days": "0.00",
       "rainfall1Week": "0.00",
       "rainfall2Weeks": "0.00",
-      "nwsid": "LKCT2",
-      "isStale": true
+      "nwsid": "LKCT2"
     },
     {
       "siteNumber": "08140860",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "Jim Ned Ck at CR 140 nr Coleman, TX",
       "latitude": "31.879247",
       "longitude": "-99.277842",
       "siteType": "ST",
-      "stage": "7.99",
-      "flow": "0.00",
-      "isStale": true
+      "stage": "7.98",
+      "flow": "0.00"
     },
     {
       "siteNumber": "08141000",
-      "dateTime": "2026-12-22T14:30:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "Hords Ck Lk nr Valera, TX",
@@ -12940,6 +12935,8 @@
       "longitude": "-99.560904",
       "siteType": "LK",
       "rainfallRecent": "0.00",
+      "rainfall30Minute": "0.00",
+      "rainfall1Hour": "0.00",
       "rainfall2Hours": "0.00",
       "rainfall3Hours": "0.00",
       "rainfall6Hours": "0.00",
@@ -12953,8 +12950,7 @@
       "rainfall1Week": "0.00",
       "rainfall2Weeks": "0.00",
       "stage": "1888.04",
-      "nwsid": "HORT2",
-      "isStale": true
+      "nwsid": "HORT2"
     },
     {
       "siteNumber": "08155200",
@@ -12972,7 +12968,7 @@
     },
     {
       "siteNumber": "08171000",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "Blanco Rv at Wimberley, TX",
@@ -12986,7 +12982,7 @@
     },
     {
       "siteNumber": "08171300",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "8",
       "agency": "USGS",
       "siteName": "Blanco Rv nr Kyle, TX",
@@ -13007,7 +13003,7 @@
       "rainfall4Days": "0.02",
       "rainfall5Days": "0.02",
       "rainfall1Week": "0.02",
-      "rainfall2Weeks": "0.19",
+      "rainfall2Weeks": "0.18",
       "stage": "2.97",
       "flow": "0.00",
       "isLCRA": "1",
@@ -13015,7 +13011,7 @@
     },
     {
       "siteNumber": "08155300",
-      "dateTime": "2026-12-22T13:55:00Z",
+      "dateTime": "2026-12-22T14:55:00Z",
       "zoomLevel": "9",
       "agency": "USGS",
       "siteName": "Barton Ck at Loop 360, Austin, TX",
@@ -13026,8 +13022,7 @@
       "flow": "0.00",
       "isLCRA": "1",
       "isCOA": "1",
-      "nwsid": "ABTT2",
-      "isStale": true
+      "nwsid": "ABTT2"
     },
     {
       "siteNumber": "08158600",
@@ -13059,7 +13054,7 @@
     },
     {
       "siteNumber": "08170950",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "9",
       "agency": "USGS",
       "siteName": "Blanco Rv at Fischer Store Rd nr Fischer, TX",
@@ -13088,7 +13083,7 @@
     },
     {
       "siteNumber": "08143890",
-      "dateTime": "2026-12-22T15:20:00Z",
+      "dateTime": "2026-12-22T15:35:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "San Saba Rv at FM 864 nr Fort McKavett, TX",
@@ -13099,7 +13094,7 @@
     },
     {
       "siteNumber": "08148500",
-      "dateTime": "2026-12-22T15:25:00Z",
+      "dateTime": "2026-12-22T15:40:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "N Llano Rv nr Junction, TX",
@@ -13128,7 +13123,7 @@
     },
     {
       "siteNumber": "08150700",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "Llano Rv nr Mason, TX",
@@ -13155,7 +13150,7 @@
     },
     {
       "siteNumber": "08150800",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "Beaver Ck nr Mason, TX",
@@ -13171,7 +13166,7 @@
     },
     {
       "siteNumber": "08151100",
-      "dateTime": "2026-12-22T15:15:00Z",
+      "dateTime": "2026-12-22T15:30:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "Llano Rv at CR 102 nr Llano, TX",
@@ -13222,16 +13217,15 @@
     },
     {
       "siteNumber": "08162501",
-      "dateTime": "2026-12-22T14:15:00Z",
+      "dateTime": "2026-12-22T15:15:00Z",
       "zoomLevel": "10",
       "agency": "USGS",
       "siteName": "Colorado Rv nr Wadsworth, TX",
       "latitude": "28.774167",
       "longitude": "-95.997500",
       "siteType": "ST",
-      "stage": "0.99",
-      "flow": "2440.00",
-      "isStale": true
+      "stage": "0.89",
+      "flow": "2120.00"
     }
   ]
 }

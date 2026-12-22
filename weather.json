@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:43:30Z",
+  "updated": "2026-12-22T15:54:56Z",
   "source": "Open-Meteo",
   "results": [
     {
@@ -7,7 +7,7 @@
       "soilMoisture": 0.183,
       "soilMoisture1to3cm": 0.201,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.17,
+      "evaporationLast72h": 0.16,
       "rainNext24h": 0.0,
       "rainChance24h": 21
     },
@@ -25,8 +25,8 @@
       "soilMoisture": 0.223,
       "soilMoisture1to3cm": 0.23,
       "rainLast72h": 0.06,
-      "evaporationLast72h": 0.17,
-      "rainNext24h": 0.02,
+      "evaporationLast72h": 0.16,
+      "rainNext24h": 0.03,
       "rainChance24h": 25
     },
     {
@@ -62,7 +62,7 @@
       "soilMoisture1to3cm": 0.23,
       "rainLast72h": 0.06,
       "evaporationLast72h": 0.16,
-      "rainNext24h": 0.0,
+      "rainNext24h": 0.02,
       "rainChance24h": 24
     },
     {
@@ -80,7 +80,7 @@
       "soilMoisture1to3cm": 0.205,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.2,
-      "rainNext24h": 0.04,
+      "rainNext24h": 0.0,
       "rainChance24h": 21
     },
     {
@@ -89,7 +89,7 @@
       "soilMoisture1to3cm": 0.205,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.17,
-      "rainNext24h": 0.02,
+      "rainNext24h": 0.0,
       "rainChance24h": 22
     },
     {
@@ -98,7 +98,7 @@
       "soilMoisture1to3cm": 0.207,
       "rainLast72h": 0.02,
       "evaporationLast72h": 0.14,
-      "rainNext24h": 0.0,
+      "rainNext24h": 0.03,
       "rainChance24h": 60
     },
     {
@@ -106,8 +106,8 @@
       "soilMoisture": 0.211,
       "soilMoisture1to3cm": 0.218,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.18,
-      "rainNext24h": 0.0,
+      "evaporationLast72h": 0.17,
+      "rainNext24h": 0.03,
       "rainChance24h": 23
     },
     {
@@ -133,7 +133,7 @@
       "soilMoisture": 0.161,
       "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.22,
+      "evaporationLast72h": 0.21,
       "rainNext24h": 0.0,
       "rainChance24h": 21
     },
