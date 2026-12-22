@@ -82,7 +82,7 @@ Two Claude scheduled tasks add judgment the rain rule can't:
 
 - **Trail calls** (about 5am and 2pm Central) read `lcra.json`, `weather.json` and
   `trails.json` and write `assessments.json`: a Wet/Dry call and one-sentence reason per trail.
-- **Closures** (about 2:45pm Central) read each trail's status page and recent rider reports and
+- **Closures** (Saturdays, about 4:40am Central) read each trail's status page and recent rider reports and
   write `status.json`: `open`, `closed` or `caution` per trail, with a note.
 
 The closures task pushes `status.json` straight to `main`. Trail calls go to `claude/trail-data-*`
