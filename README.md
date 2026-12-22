@@ -82,7 +82,7 @@ Two Claude scheduled tasks add judgment the rain rule can't:
 
 - **Trail calls** (about 5am and 2pm Central) read `lcra.json`, `weather.json` and
   `trails.json` and write `assessments.json`: a Wet/Dry call and one-sentence reason per trail.
-- **Closures** (Saturdays, about 4:40am Central) read each trail's status page and recent rider reports and
+- **Closures** (Wednesdays and Saturdays, about 4:40am Central) read each trail's status page and recent rider reports and
   write `status.json`: `open`, `closed` or `caution` per trail, with a note.
 
 The closures task pushes `status.json` straight to `main`. Trail calls go to `claude/trail-data-*`
@@ -93,7 +93,7 @@ Every 4-hour run applies them like this:
 
 - Claude's call is used while it is under 24 hours old **and** the trail's station has recorded no
   rain since Claude made it. Otherwise the rain rule decides, so new rain always wins.
-- Status is shown while it is under 72 hours old.
+- Status is shown while it is under 8 days old.
 - If either file is missing or stale, predictions are rule-only and still complete.
 
 ## How it runs

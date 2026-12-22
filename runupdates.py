@@ -232,7 +232,7 @@ RAIN_WINDOWS = [
     (24, "rainfall1Day"),
 ]
 ASSESSMENT_MAX_AGE_HOURS = 24
-STATUS_MAX_AGE_HOURS = 72
+STATUS_MAX_AGE_HOURS = 8 * 24  # checked twice a week; survives a missed run
 
 
 def parse_time(value):
