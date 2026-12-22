@@ -82,11 +82,12 @@ Two Claude scheduled tasks add judgment the rain rule can't:
 
 - **Trail calls** (about 5am and 2pm Central) read `lcra.json`, `weather.json` and
   `trails.json` and write `assessments.json`: a Wet/Dry call and one-sentence reason per trail.
-- **Closures** (about 4:30am Central) read each trail's status page and recent rider reports and
+- **Closures** (about 2:45pm Central) read each trail's status page and recent rider reports and
   write `status.json`: `open`, `closed` or `caution` per trail, with a note.
 
-They push to `claude/trail-data-*` branches. The workflow takes only those two files (if valid and
-newer than `main`'s copy), folds them into `predictions.json`, and deletes the branch.
+The closures task pushes `status.json` straight to `main`. Trail calls go to `claude/trail-data-*`
+branches: the workflow takes only those two files (if valid and newer than `main`'s copy) and
+deletes the branch. Either kind of push rebuilds `predictions.json` right away.
 
 Every 4-hour run applies them like this:
 
