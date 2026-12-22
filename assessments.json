@@ -1,115 +1,115 @@
 {
- "updated": "2026-12-22T15:54:36Z",
+ "updated": "2026-12-22T20:11:33Z",
  "results": [
   {
    "trail": "Brushy Creek",
    "prediction": "Dry",
-   "reason": "No rain in a week; slow-draining but soil is dry."
+   "reason": "0.00 in. this week; slow-draining, but no recent rain and soil is fairly dry."
   },
   {
    "trail": "Barton Creek Greenbelt",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.03 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Walnut Creek",
    "prediction": "Dry",
-   "reason": "0.06 in. in 72h; heavy shade but soil dry and creek not flowing."
+   "reason": "Only 0.01 in. this week; shaded dirt has had no real rain to hold."
   },
   {
    "trail": "South Austin Trail Network",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.03 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Suburban Ninja",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "St Edwards",
    "prediction": "Dry",
-   "reason": "0.02 in. this week; Bull Creek flow low at 1.6 cfs."
+   "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Bull Creek",
    "prediction": "Dry",
-   "reason": "0.02 in. this week; Bull Creek flow low at 1.6 cfs."
+   "reason": "0.01 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Mt Lakeway",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Muleshoe Bend",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Pace Bend",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Bluff Creek Ranch",
    "prediction": "Dry",
-   "reason": "Only 0.07 in. this week; shaded but soil dry, so Dry despite rule-based Wet."
+   "reason": "About 0.1 in. or less this week; too little to keep the shaded trail wet."
   },
   {
    "trail": "Emma Long",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Flat Rock Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Lake Georgetown",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Pedernales Falls",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "McKinney Falls",
    "prediction": "Dry",
-   "reason": "0.02 in. this week; creek flow only 2 cfs."
+   "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Reimers Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Reveille Peak Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Rocky Hill Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "Under 0.1 in. this week; too little to leave the shaded dirt muddy."
   },
   {
    "trail": "Spider Mountain",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Thumper",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Forrest Creek Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.01 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "McKinney Roughs",
@@ -119,17 +119,17 @@
   {
    "trail": "Bauerle Ranch",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.03 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Grelle",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   },
   {
    "trail": "Shaffer Bend",
    "prediction": "Dry",
-   "reason": "No meaningful rain this week and soil moisture is low."
+   "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected."
   }
  ]
 }
