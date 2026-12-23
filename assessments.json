@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T11:08:11Z",
+  "updated": "2026-12-23T20:08:10Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "No rain this week; slow-draining, but the ground has had ample time to dry."
+      "reason": "No rain all week at the nearest gauge; slow-draining ground has had time to dry."
     },
     {
       "trail": "Barton Creek Greenbelt",
@@ -19,7 +19,7 @@
     {
       "trail": "South Austin Trail Network",
       "prediction": "Dry",
-      "reason": "Just 0.05 in. this week and no creek flow; too little rain to leave mud despite the rule's Wet."
+      "reason": "Only 0.05 in. this week and no creek flow; too little rain to leave mud."
     },
     {
       "trail": "Suburban Ninja",
@@ -29,17 +29,17 @@
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week and Bull Creek is low at 1.9 cfs; too light for the rule's Wet call."
+      "reason": "Only 0.10 in. this week and Bull Creek is low at 1.6 cfs; too light for the rule's Wet call."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "0.10 in. this week and creek low at 1.9 cfs; crossings passable, too little rain for mud."
+      "reason": "Only 0.03 in. this week and creek is low at 1.6 cfs; too little rain for mud."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "Light 0.06 in. early today and none otherwise; not enough for mud despite the rule's Wet."
+      "reason": "Only 0.06 in. this week with good drying since; not enough for mud."
     },
     {
       "trail": "Muleshoe Bend",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.24 in. in the last 6 hours on heavily shaded ground with already damp soil."
+      "reason": "0.26 in. over three days, soil still very damp and heavy shade slows drying in the cool."
     },
     {
       "trail": "Emma Long",
@@ -94,7 +94,7 @@
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Wet",
-      "reason": "0.24 in. in the last 6 hours; shaded dirt on damp soil, likely slick with sticky mud."
+      "reason": "0.24 in. overnight on shaded dirt, damp soil and cool temps; sticky mud likely."
     },
     {
       "trail": "Spider Mountain",
@@ -109,17 +109,17 @@
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.25 in. in the last 6 hours on shaded dirt with very wet soil."
+      "reason": "0.25 in. overnight on shaded dirt with very wet soil and little drying."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Wet",
-      "reason": "0.33 in. in the past day, 0.20 in the last 6 hours; soil still damp this morning."
+      "reason": "0.39 in. over the past few days, much of it overnight; cool and likely still soft."
     },
     {
       "trail": "Bauerle Ranch",
       "prediction": "Dry",
-      "reason": "Just 0.05 in. this week and no creek flow; slow-draining loop should be dry despite rule's Wet."
+      "reason": "Only 0.05 in. this week and no creek flow; the slow-draining loop should be dry."
     },
     {
       "trail": "Grelle",
