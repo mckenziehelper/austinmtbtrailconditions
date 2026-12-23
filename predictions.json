@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:08:30Z",
+  "updated": "2026-12-23T20:59:56Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -80,8 +80,8 @@
       "temperature": "Cool",
       "soilMoisture": 0.197,
       "rainChance24h": 1,
-      "crossingStage": 1.49,
-      "crossingFlow": 1.64,
+      "crossingStage": 1.5,
+      "crossingFlow": 1.91,
       "source": "claude",
       "reason": "Only 0.10 in. this week and Bull Creek is low at 1.6 cfs; too light for the rule's Wet call.",
       "status": "open",
@@ -95,8 +95,8 @@
       "temperature": "Cool",
       "soilMoisture": 0.197,
       "rainChance24h": 0,
-      "crossingStage": 1.49,
-      "crossingFlow": 1.64,
+      "crossingStage": 1.5,
+      "crossingFlow": 1.91,
       "source": "claude",
       "reason": "Only 0.03 in. this week and creek is low at 1.6 cfs; too little rain for mud.",
       "status": "open",
@@ -349,7 +349,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cool",
+      "temperature": "Cold",
       "soilMoisture": 0.155,
       "rainChance24h": 1,
       "source": "claude",
@@ -445,7 +445,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Cool"
+      "temperature": "Cold"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T20:08:30Z",
+  "updated": "2026-12-23T20:59:56Z",
   "source": "Open-Meteo",
   "results": [
     {
@@ -52,7 +52,7 @@
       "soilMoisture": 0.197,
       "soilMoisture1to3cm": 0.229,
       "rainLast72h": 0.06,
-      "evaporationLast72h": 0.17,
+      "evaporationLast72h": 0.18,
       "rainNext24h": 0.0,
       "rainChance24h": 1
     },
