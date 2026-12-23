@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T15:43:05Z",
+  "updated": "2026-12-23T10:43:00Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -100,7 +100,8 @@
     },
     {
       "trail": "Spider Mountain",
-      "status": "open",
+      "status": "caution",
+      "statusNote": "Open today; no lift tickets Dec 24-25, reopens Dec 26",
       "source": "https://www.spidermountain.com/"
     },
     {
