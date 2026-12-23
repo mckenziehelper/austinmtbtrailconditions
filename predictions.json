@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T04:25:05Z",
+  "updated": "2026-12-23T10:43:31Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -7,42 +7,40 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.172,
-      "rainChance24h": 23,
+      "soilMoisture": 0.168,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "0.00 in. this week; slow-draining, but no recent rain and soil is fairly dry.",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Barton Creek Greenbelt",
       "station": "Barton Creek at Loop 360, Austin",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.19,
-      "rainChance24h": 39,
+      "soilMoisture": 0.243,
+      "rainChance24h": 0,
       "crossingStage": 1.69,
       "crossingFlow": 0.0,
-      "source": "claude",
-      "reason": "0.03 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Walnut Creek",
       "station": "Pflugerville 3 SSE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.213,
-      "rainChance24h": 32,
+      "soilMoisture": 0.212,
+      "rainChance24h": 0,
       "crossingStage": 0.03,
       "crossingFlow": null,
-      "source": "claude",
-      "reason": "Only 0.01 in. this week; shaded dirt has had no real rain to hold.",
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "South Austin Trail Network",
@@ -50,13 +48,13 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.158,
-      "rainChance24h": 38,
+      "soilMoisture": 0.281,
+      "rainChance24h": 0,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Suburban Ninja",
@@ -64,104 +62,100 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.172,
-      "rainChance24h": 21,
+      "soilMoisture": 0.168,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "St Edwards",
       "station": "Jollyville 2 SW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.213,
-      "rainChance24h": 29,
+      "soilMoisture": 0.212,
+      "rainChance24h": 0,
       "crossingStage": 1.5,
       "crossingFlow": 1.91,
-      "source": "claude",
-      "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Bull Creek",
       "station": "Bull Creek at Loop 360, Austin",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Mild",
-      "soilMoisture": 0.213,
-      "rainChance24h": 31,
+      "temperature": "Cool",
+      "soilMoisture": 0.212,
+      "rainChance24h": 0,
       "crossingStage": 1.5,
       "crossingFlow": 1.91,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Mt Lakeway",
       "station": "Lakeway 2 E",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.168,
-      "rainChance24h": 24,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.221,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Muleshoe Bend",
       "station": "Spicewood 2 NNE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.179,
-      "rainChance24h": 20,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.173,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Pace Bend",
       "station": "Cow Creek near Lago Vista",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.179,
-      "rainChance24h": 20,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.173,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Bluff Creek Ranch",
       "station": "Waldeck 1 SW",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Mild",
-      "soilMoisture": 0.276,
-      "rainChance24h": 57,
+      "temperature": "Cool",
+      "soilMoisture": 0.334,
+      "rainChance24h": 2,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Emma Long",
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Mild",
-      "soilMoisture": 0.2,
-      "rainChance24h": 33,
+      "temperature": "Cool",
+      "soilMoisture": 0.204,
+      "rainChance24h": 0,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Flat Rock Ranch",
@@ -169,26 +163,25 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.156,
-      "rainChance24h": 21,
+      "soilMoisture": 0.222,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
       "status": "closed",
       "statusNote": "Closed for hunting season; reopens Jan 1, 2027",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Lake Georgetown",
       "station": "Florence 3 SW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.171,
-      "rainChance24h": 20,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.164,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Pedernales Falls",
@@ -196,40 +189,39 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cool",
-      "soilMoisture": 0.153,
-      "rainChance24h": 26,
+      "soilMoisture": 0.172,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "McKinney Falls",
       "station": "Onion Creek at Hwy 183, Austin",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.19,
-      "rainChance24h": 54,
+      "soilMoisture": 0.243,
+      "rainChance24h": 0,
       "crossingStage": 4.65,
       "crossingFlow": 2.38,
-      "source": "claude",
-      "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Reimers Ranch",
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
-      "soilMoisture": 0.157,
-      "rainChance24h": 26,
+      "temperature": "Cool",
+      "soilMoisture": 0.178,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -237,25 +229,24 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.232,
-      "rainChance24h": 20,
+      "soilMoisture": 0.189,
+      "rainChance24h": 0,
       "source": "rule",
       "status": "closed",
       "statusNote": "Events only; day use ended Oct 2026",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Rocky Hill Ranch",
       "station": "Colorado River at Smithville",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.252,
-      "rainChance24h": 47,
-      "source": "claude",
-      "reason": "Under 0.1 in. this week; too little to leave the shaded dirt muddy.",
+      "soilMoisture": 0.317,
+      "rainChance24h": 1,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Spider Mountain",
@@ -263,38 +254,37 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.135,
-      "rainChance24h": 21,
+      "soilMoisture": 0.132,
+      "rainChance24h": 0,
       "source": "rule",
-      "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "status": "caution",
+      "statusNote": "Open today; no lift tickets Dec 24-25, reopens Dec 26",
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Thumper",
       "station": "Jollyville 2 SW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.213,
-      "rainChance24h": 30,
-      "source": "claude",
-      "reason": "0.02 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.212,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Forrest Creek Ranch",
       "station": "Cedar Creek 3 WSW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.195,
-      "rainChance24h": 56,
-      "source": "claude",
-      "reason": "0.01 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.389,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "caution",
       "statusNote": "Private; open ride days only \u2014 check FB group",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "McKinney Roughs",
@@ -302,11 +292,11 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.142,
-      "rainChance24h": 55,
+      "soilMoisture": 0.268,
+      "rainChance24h": 0,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Bauerle Ranch",
@@ -314,50 +304,48 @@
       "prediction": "Wet",
       "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.168,
-      "rainChance24h": 46,
+      "soilMoisture": 0.277,
+      "rainChance24h": 0,
       "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Grelle",
       "station": "Spicewood 2 NNE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.142,
-      "rainChance24h": 20,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.14,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "trail": "Shaffer Bend",
       "station": "Marble Falls 6 ENE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool",
-      "soilMoisture": 0.173,
-      "rainChance24h": 21,
-      "source": "claude",
-      "reason": "0.00 in. of rain in the past week at the nearest gauge; no mud expected.",
+      "soilMoisture": 0.168,
+      "rainChance24h": 0,
+      "source": "rule",
       "status": "open",
-      "statusChecked": "2026-12-22T15:43:05Z"
+      "statusChecked": "2026-12-23T10:43:00Z"
     },
     {
       "station": "Barton Creek at Loop 360, Austin",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Cedar Creek 3 WSW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
@@ -380,14 +368,14 @@
     },
     {
       "station": "Cow Creek near Lago Vista",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Florence 3 SW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
@@ -404,27 +392,27 @@
     },
     {
       "station": "Jollyville 2 SW",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Wet",
       "isDry": false,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Lakeway 2 E",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Cool"
     },
     {
       "station": "Manchaca 4 W",
@@ -434,26 +422,26 @@
     },
     {
       "station": "Marble Falls 6 ENE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Pflugerville 3 SSE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
       "station": "Spicewood 2 NNE",
-      "prediction": "Dry",
-      "isDry": true,
+      "prediction": "Wet",
+      "isDry": false,
       "temperature": "Cool"
     },
     {
