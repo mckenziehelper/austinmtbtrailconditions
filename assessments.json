@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:08:09Z",
+  "updated": "2026-12-24T20:08:10Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -34,7 +34,7 @@
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week and creek is low at 1.6 cfs; rule's Wet call isn't supported."
+      "reason": "Only 0.04 in. this week and creek is low at 1.6 cfs."
     },
     {
       "trail": "Mt Lakeway",
@@ -44,7 +44,7 @@
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week; too little for mud despite shade and the rule's Wet call."
+      "reason": "Only 0.02 in. this week; too little to leave mud, even in shade."
     },
     {
       "trail": "Pace Bend",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.18 in. Tuesday-Wednesday, soil still very damp and heavy shade slows drying."
+      "reason": "0.17 in. Tue-Wed on top of earlier rain; soil still damp and heavy shade slows drying."
     },
     {
       "trail": "Emma Long",
@@ -94,7 +94,7 @@
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Wet",
-      "reason": "0.24 in. Wednesday on shaded dirt, damp soil and cool temps; sticky mud likely."
+      "reason": "0.24 in. Tue-Wed on shaded dirt with damp soil and cool temps; sticky mud still likely."
     },
     {
       "trail": "Spider Mountain",
@@ -109,12 +109,12 @@
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.25 in. Wednesday on shaded dirt with very wet soil and little drying."
+      "reason": "0.25 in. Tue-Wed on shaded dirt and the soil is still very wet."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Wet",
-      "reason": "0.39 in. over three days, 0.20 in. of it Wednesday; cool and likely still soft."
+      "reason": "0.33 in. Tue-Wed with only cool, weak drying since; trails likely still soft."
     },
     {
       "trail": "Bauerle Ranch",
@@ -124,7 +124,7 @@
     {
       "trail": "Grelle",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week on rocky ground with dry soil; rule's Wet call isn't supported."
+      "reason": "Only 0.02 in. this week on rocky ground with dry soil."
     },
     {
       "trail": "Shaffer Bend",
