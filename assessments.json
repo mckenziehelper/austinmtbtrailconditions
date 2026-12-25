@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:08:10Z",
+  "updated": "2026-12-25T11:08:12Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -39,7 +39,7 @@
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "Only 0.06 in. this week with good drying since; not enough for mud."
+      "reason": "Only 0.06 in. this week with no rain in the past day; not enough for mud."
     },
     {
       "trail": "Muleshoe Bend",
@@ -53,8 +53,8 @@
     },
     {
       "trail": "Bluff Creek Ranch",
-      "prediction": "Wet",
-      "reason": "0.17 in. Tue-Wed on top of earlier rain; soil still damp and heavy shade slows drying."
+      "prediction": "Dry",
+      "reason": "Just 0.26 in. this week, none in the past day; earlier Wet call has had time to dry out."
     },
     {
       "trail": "Emma Long",
@@ -79,7 +79,7 @@
     {
       "trail": "McKinney Falls",
       "prediction": "Dry",
-      "reason": "Only 0.09 in. this week and Onion Creek is low at 2.4 cfs; too little rain for mud."
+      "reason": "Only 0.09 in. this week and Onion Creek is low at 2.5 cfs; too little rain for mud."
     },
     {
       "trail": "Reimers Ranch",
@@ -93,8 +93,8 @@
     },
     {
       "trail": "Rocky Hill Ranch",
-      "prediction": "Wet",
-      "reason": "0.24 in. Tue-Wed on shaded dirt with damp soil and cool temps; sticky mud still likely."
+      "prediction": "Dry",
+      "reason": "0.31 in. this week, none in the past day; sandy hard-pack should have drained since Wednesday."
     },
     {
       "trail": "Spider Mountain",
@@ -109,12 +109,12 @@
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Wet",
-      "reason": "0.25 in. Tue-Wed on shaded dirt and the soil is still very wet."
+      "reason": "0.25 in. midweek on shaded dirt, cold, and soil still very wet; likely soft."
     },
     {
       "trail": "McKinney Roughs",
-      "prediction": "Wet",
-      "reason": "0.33 in. Tue-Wed with only cool, weak drying since; trails likely still soft."
+      "prediction": "Dry",
+      "reason": "0.39 in. this week but none in the past day and topsoil has dried out."
     },
     {
       "trail": "Bauerle Ranch",
