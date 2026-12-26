@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T20:08:09Z",
+  "updated": "2026-12-26T11:08:00Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "No rain in a week and soil is dry; even this slow-draining trail is good."
+      "reason": "No rain in a week and soil is fairly dry; even this slow-draining trail is good."
     },
     {
       "trail": "Barton Creek Greenbelt",
@@ -24,27 +24,27 @@
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "No measurable rain in a week and soil is dry."
+      "reason": "No measurable rain in a week and soil is fairly dry."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week and Bull Creek is low."
+      "reason": "Only 0.10 in. this week, none in 3 days, and Bull Creek is low."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week and creek flow is low at 1.6 cfs."
+      "reason": "Only 0.04 in. this week and Bull Creek flow is low at 1.6 cfs."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "Just 0.06 in. this week, none in the last two days."
+      "reason": "Just 0.06 in. this week and none in the past 3 days."
     },
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. in two weeks; soil is dry despite the shade."
+      "reason": "Only 0.02 in. this week; dry despite the heavy shade."
     },
     {
       "trail": "Pace Bend",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "0.17 in. a few days ago and soil is moderate; watch for slick pine needles."
+      "reason": "0.26 in. this week, none in 3 days; fine, but pine needles can be slick."
     },
     {
       "trail": "Emma Long",
@@ -79,7 +79,7 @@
     {
       "trail": "McKinney Falls",
       "prediction": "Dry",
-      "reason": "Only 0.09 in. this week and Onion Creek flow is low at 2.5 cfs."
+      "reason": "Only 0.09 in. this week, none in 3 days, and Onion Creek flow is low at 2.3 cfs."
     },
     {
       "trail": "Reimers Ranch",
@@ -89,12 +89,12 @@
     {
       "trail": "Reveille Peak Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week, none in the last two days."
+      "reason": "Only 0.02 in. this week and none in the past 3 days."
     },
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Dry",
-      "reason": "About a quarter inch 2-3 days ago on sandy hard-pack; drying since, soil moderate."
+      "reason": "0.31 in. this week but none in 3 days; sandy hard-pack has drained."
     },
     {
       "trail": "Spider Mountain",
@@ -104,17 +104,17 @@
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week and soil is moderate."
+      "reason": "Only 0.10 in. this week and none in the past 3 days."
     },
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Dry",
-      "reason": "Dry despite rule's Wet: only 0.25 in. 2-3 days ago, none since; shaded spots may be damp."
+      "reason": "0.26 in. this week, none in 3 days; shaded spots may be slightly damp."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Dry",
-      "reason": "About 0.33 in. 2-3 days ago, none since; soil is already very dry."
+      "reason": "0.39 in. this week, none in 3 days; soil is already very dry."
     },
     {
       "trail": "Bauerle Ranch",
@@ -129,7 +129,7 @@
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "Only 0.01 in. this week; soil is dry."
+      "reason": "Only 0.01 in. this week and none in the past 3 days."
     }
   ]
 }
