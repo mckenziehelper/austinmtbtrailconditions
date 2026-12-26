@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:43:00Z",
+  "updated": "2026-12-26T10:42:38Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -53,7 +53,8 @@
     },
     {
       "trail": "Bluff Creek Ranch",
-      "status": "open",
+      "status": "closed",
+      "statusNote": "Ranch website says the course is closed (checked Dec 26)",
       "source": "https://bcrwarda.com/"
     },
     {
@@ -100,8 +101,7 @@
     },
     {
       "trail": "Spider Mountain",
-      "status": "caution",
-      "statusNote": "Open today; no lift tickets Dec 24-25, reopens Dec 26",
+      "status": "open",
       "source": "https://www.spidermountain.com/"
     },
     {
