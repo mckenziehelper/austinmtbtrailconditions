@@ -1,135 +1,135 @@
 {
-  "updated": "2026-12-27T11:08:08Z",
+  "updated": "2026-12-27T20:08:05Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "prediction": "Dry",
-      "reason": "No rain this week; slow-draining trail has dried."
+      "reason": "No rain all week; even this slow-draining trail has had ample time to dry."
     },
     {
       "trail": "Barton Creek Greenbelt",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week, none in 3 days; rocks dry, creek not flowing."
+      "reason": "Only 0.04 in. this week, none in 3 days; rocks dry and the creek isn't flowing."
     },
     {
       "trail": "Walnut Creek",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week, none in 3 days; even shaded dirt is dry."
+      "reason": "0.04 in. this week, none in 3 days, and Walnut Creek is very low; shaded dirt is dry."
     },
     {
       "trail": "South Austin Trail Network",
       "prediction": "Dry",
-      "reason": "Only 0.05 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.05 in. this week, none in 3 days; Slaughter Creek isn't flowing."
     },
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "No rain this week; soil is fairly dry."
+      "reason": "No rain all week; soil is fairly dry."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.10 in. this week, none in 3 days; creek is low and soil fairly dry."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.04 in. this week, none in 3 days; creek crossings are low."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "Only 0.06 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.06 in. this week, none in 3 days; soil is fairly dry."
     },
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week, none in 3 days; shaded trail is dry."
+      "reason": "0.02 in. this week, none in 3 days; shaded sand and rock are dry."
     },
     {
       "trail": "Pace Bend",
       "prediction": "Dry",
-      "reason": "Only 0.01 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.01 in. this week, none in 3 days; rocky, open terrain is dry."
     },
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.26 in. this week, none in 3 days; shaded soil has dried."
+      "reason": "0.26 in. this week but none in 3 days; shaded soil has dried."
     },
     {
       "trail": "Emma Long",
       "prediction": "Dry",
-      "reason": "Only 0.06 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.06 in. this week, none in 3 days; limestone ledges are dry."
     },
     {
       "trail": "Flat Rock Ranch",
       "prediction": "Dry",
-      "reason": "No rain this week; soil is fairly dry."
+      "reason": "No rain in two weeks; rocky ground is dry."
     },
     {
       "trail": "Lake Georgetown",
       "prediction": "Dry",
-      "reason": "Only 0.01 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.01 in. this week, none in 3 days; limestone is dry."
     },
     {
       "trail": "Pedernales Falls",
       "prediction": "Dry",
-      "reason": "No rain this week; soil is fairly dry."
+      "reason": "No rain in two weeks; rocky trails are dry."
     },
     {
       "trail": "McKinney Falls",
       "prediction": "Dry",
-      "reason": "Only 0.09 in. this week, none in 3 days; soil is dry."
+      "reason": "0.09 in. this week, none in 3 days; soil dry and Onion Creek is barely flowing."
     },
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "No rain this week; soil is fairly dry."
+      "reason": "No rain in two weeks; sandy singletrack is dry."
     },
     {
       "trail": "Reveille Peak Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.02 in. this week, none in 3 days; soil is fairly dry."
     },
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.31 in. this week, none in 3 days; shaded dirt has dried."
+      "reason": "0.31 in. this week but none in 3 days; shaded sandy dirt has dried."
     },
     {
       "trail": "Spider Mountain",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week, none in 3 days; soil is very dry."
+      "reason": "0.02 in. this week, none in 3 days; soil is very dry."
     },
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "Only 0.10 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.10 in. this week, none in 3 days; rocky singletrack is dry."
     },
     {
       "trail": "Forrest Creek Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.26 in. this week, none in 3 days; shaded soil slightly damp but rideable."
+      "reason": "0.26 in. this week, none in 3 days; shaded soil slightly damp but rideable."
     },
     {
       "trail": "McKinney Roughs",
       "prediction": "Dry",
-      "reason": "Only 0.39 in. this week, none in 3 days; soil is very dry."
+      "reason": "0.39 in. this week but none in 3 days; soil is very dry."
     },
     {
       "trail": "Bauerle Ranch",
       "prediction": "Dry",
-      "reason": "Only 0.05 in. this week, none in 3 days; slow drainage is no issue now."
+      "reason": "0.05 in. this week, none in 3 days; slow drainage isn't an issue now."
     },
     {
       "trail": "Grelle",
       "prediction": "Dry",
-      "reason": "Only 0.02 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.02 in. this week, none in 3 days; rocky trail is dry."
     },
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "Only 0.01 in. this week, none in 3 days; soil is fairly dry."
+      "reason": "0.01 in. this week, none in 3 days; soil is fairly dry."
     }
   ]
 }
