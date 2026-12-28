@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:08:05Z",
+  "updated": "2026-12-28T11:08:38Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -9,7 +9,7 @@
     {
       "trail": "Barton Creek Greenbelt",
       "prediction": "Dry",
-      "reason": "Only 0.04 in. this week, none in 3 days; rocks dry and the creek isn't flowing."
+      "reason": "Only 0.04 in. this week, none in 3 days; rocks are dry and the creek isn't flowing."
     },
     {
       "trail": "Walnut Creek",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "0.26 in. this week but none in 3 days; shaded soil has dried."
+      "reason": "0.18 in. this week but none in 3 days; shaded soil has dried."
     },
     {
       "trail": "Emma Long",
@@ -94,7 +94,7 @@
     {
       "trail": "Rocky Hill Ranch",
       "prediction": "Dry",
-      "reason": "0.31 in. this week but none in 3 days; shaded sandy dirt has dried."
+      "reason": "0.26 in. this week but none in 3 days; shaded sandy dirt has dried."
     },
     {
       "trail": "Spider Mountain",
