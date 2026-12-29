@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:08:39Z",
+  "updated": "2026-12-29T11:55:33Z",
   "source": "Open-Meteo",
   "results": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "trail": "Barton Creek Greenbelt",
-      "soilMoisture": 0.16,
+      "soilMoisture": 0.161,
       "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.35,
@@ -31,7 +31,7 @@
     },
     {
       "trail": "South Austin Trail Network",
-      "soilMoisture": 0.153,
+      "soilMoisture": 0.154,
       "soilMoisture1to3cm": 0.19,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.38,
@@ -67,7 +67,7 @@
     },
     {
       "trail": "Mt Lakeway",
-      "soilMoisture": 0.149,
+      "soilMoisture": 0.15,
       "soilMoisture1to3cm": 0.185,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.35,
@@ -94,7 +94,7 @@
     },
     {
       "trail": "Bluff Creek Ranch",
-      "soilMoisture": 0.142,
+      "soilMoisture": 0.141,
       "soilMoisture1to3cm": 0.146,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,
@@ -112,7 +112,7 @@
     },
     {
       "trail": "Flat Rock Ranch",
-      "soilMoisture": 0.143,
+      "soilMoisture": 0.144,
       "soilMoisture1to3cm": 0.185,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.35,
@@ -139,7 +139,7 @@
     },
     {
       "trail": "McKinney Falls",
-      "soilMoisture": 0.16,
+      "soilMoisture": 0.161,
       "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.33,
@@ -151,13 +151,13 @@
       "soilMoisture": 0.142,
       "soilMoisture1to3cm": 0.18,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
       "rainChance24h": 0
     },
     {
       "trail": "Reveille Peak Ranch",
-      "soilMoisture": 0.155,
+      "soilMoisture": 0.156,
       "soilMoisture1to3cm": 0.187,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.3,
@@ -193,7 +193,7 @@
     },
     {
       "trail": "Forrest Creek Ranch",
-      "soilMoisture": 0.197,
+      "soilMoisture": 0.196,
       "soilMoisture1to3cm": 0.213,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T11:08:39Z",
+  "updated": "2026-12-29T11:55:33Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.138,
       "rainChance24h": 0,
       "source": "claude",
@@ -19,8 +19,8 @@
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold",
-      "soilMoisture": 0.16,
+      "temperature": "Cold",
+      "soilMoisture": 0.161,
       "rainChance24h": 0,
       "crossingStage": 1.68,
       "crossingFlow": 0.0,
@@ -50,7 +50,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.153,
+      "soilMoisture": 0.154,
       "rainChance24h": 0,
       "crossingStage": 3.26,
       "crossingFlow": 0.0,
@@ -64,7 +64,7 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.138,
       "rainChance24h": 0,
       "source": "claude",
@@ -108,7 +108,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.149,
+      "soilMoisture": 0.15,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in 3 days and only 0.06 in. this week; trail is dry.",
@@ -120,7 +120,7 @@
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.158,
       "rainChance24h": 0,
       "source": "claude",
@@ -147,7 +147,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.142,
+      "soilMoisture": 0.141,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in 3 days, 0.18 in. this week, and soil is fairly dry; pine needles should be fine.",
@@ -173,8 +173,8 @@
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.143,
+      "temperature": "Very Cold",
+      "soilMoisture": 0.144,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks so it's dry, but the ranch is closed through December for hunting.",
@@ -214,7 +214,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Cold",
-      "soilMoisture": 0.16,
+      "soilMoisture": 0.161,
       "rainChance24h": 0,
       "crossingStage": 4.64,
       "crossingFlow": 2.3,
@@ -242,7 +242,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Very Cold",
-      "soilMoisture": 0.155,
+      "soilMoisture": 0.156,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in 3 days and only 0.02 in. this week; trail is dry.",
@@ -295,7 +295,7 @@
       "prediction": "Dry",
       "isDry": true,
       "temperature": "Very Cold",
-      "soilMoisture": 0.197,
+      "soilMoisture": 0.196,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in 3 days, 0.25 in. this week; shaded dirt has had time to dry.",
@@ -336,7 +336,7 @@
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.131,
       "rainChance24h": 0,
       "source": "claude",
@@ -349,7 +349,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.158,
       "rainChance24h": 0,
       "source": "claude",
@@ -361,7 +361,7 @@
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold"
+      "temperature": "Cold"
     },
     {
       "station": "Cedar Creek 3 WSW",
@@ -379,7 +379,7 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Colorado River at Smithville",
@@ -403,7 +403,7 @@
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Johnson City 10 E",
@@ -445,7 +445,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
@@ -463,7 +463,7 @@
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Tow 10 ESE",
