@@ -1,240 +1,240 @@
 {
-  "updated": "2026-12-29T11:55:33Z",
+  "updated": "2026-12-29T19:31:55Z",
   "source": "Open-Meteo",
   "results": [
     {
       "trail": "Brushy Creek",
-      "soilMoisture": 0.138,
+      "soilMoisture": 0.139,
       "soilMoisture1to3cm": 0.177,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.32,
+      "evaporationLast72h": 0.31,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Barton Creek Greenbelt",
-      "soilMoisture": 0.161,
+      "soilMoisture": 0.16,
       "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 3
     },
     {
       "trail": "Walnut Creek",
       "soilMoisture": 0.17,
-      "soilMoisture1to3cm": 0.196,
+      "soilMoisture1to3cm": 0.197,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.36,
+      "evaporationLast72h": 0.35,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "South Austin Trail Network",
-      "soilMoisture": 0.154,
-      "soilMoisture1to3cm": 0.19,
+      "soilMoisture": 0.153,
+      "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.38,
+      "evaporationLast72h": 0.36,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 3
     },
     {
       "trail": "Suburban Ninja",
-      "soilMoisture": 0.138,
+      "soilMoisture": 0.139,
       "soilMoisture1to3cm": 0.177,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.32,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "St Edwards",
       "soilMoisture": 0.17,
-      "soilMoisture1to3cm": 0.196,
+      "soilMoisture1to3cm": 0.197,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.37,
+      "evaporationLast72h": 0.36,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Bull Creek",
       "soilMoisture": 0.17,
-      "soilMoisture1to3cm": 0.196,
+      "soilMoisture1to3cm": 0.197,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.36,
+      "evaporationLast72h": 0.35,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Mt Lakeway",
-      "soilMoisture": 0.15,
+      "soilMoisture": 0.149,
       "soilMoisture1to3cm": 0.185,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Muleshoe Bend",
-      "soilMoisture": 0.158,
-      "soilMoisture1to3cm": 0.187,
+      "soilMoisture": 0.159,
+      "soilMoisture1to3cm": 0.188,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.36,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Pace Bend",
-      "soilMoisture": 0.158,
-      "soilMoisture1to3cm": 0.187,
+      "soilMoisture": 0.159,
+      "soilMoisture1to3cm": 0.188,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.33,
+      "evaporationLast72h": 0.32,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Bluff Creek Ranch",
-      "soilMoisture": 0.141,
-      "soilMoisture1to3cm": 0.146,
+      "soilMoisture": 0.135,
+      "soilMoisture1to3cm": 0.144,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.34,
+      "evaporationLast72h": 0.33,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Emma Long",
-      "soilMoisture": 0.178,
+      "soilMoisture": 0.177,
       "soilMoisture1to3cm": 0.2,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.34,
+      "evaporationLast72h": 0.33,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Flat Rock Ranch",
-      "soilMoisture": 0.144,
+      "soilMoisture": 0.143,
       "soilMoisture1to3cm": 0.185,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Lake Georgetown",
       "soilMoisture": 0.137,
-      "soilMoisture1to3cm": 0.175,
+      "soilMoisture1to3cm": 0.176,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.37,
+      "evaporationLast72h": 0.36,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Pedernales Falls",
       "soilMoisture": 0.145,
       "soilMoisture1to3cm": 0.182,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.34,
+      "evaporationLast72h": 0.32,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "McKinney Falls",
-      "soilMoisture": 0.161,
+      "soilMoisture": 0.16,
       "soilMoisture1to3cm": 0.189,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.33,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 3
     },
     {
       "trail": "Reimers Ranch",
       "soilMoisture": 0.142,
-      "soilMoisture1to3cm": 0.18,
+      "soilMoisture1to3cm": 0.181,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.34,
+      "evaporationLast72h": 0.33,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Reveille Peak Ranch",
       "soilMoisture": 0.156,
       "soilMoisture1to3cm": 0.187,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.3,
+      "evaporationLast72h": 0.29,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Rocky Hill Ranch",
-      "soilMoisture": 0.131,
-      "soilMoisture1to3cm": 0.135,
+      "soilMoisture": 0.125,
+      "soilMoisture1to3cm": 0.133,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.36,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 1
     },
     {
       "trail": "Spider Mountain",
-      "soilMoisture": 0.088,
-      "soilMoisture1to3cm": 0.099,
+      "soilMoisture": 0.087,
+      "soilMoisture1to3cm": 0.1,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.33,
+      "evaporationLast72h": 0.31,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Thumper",
       "soilMoisture": 0.17,
-      "soilMoisture1to3cm": 0.196,
+      "soilMoisture1to3cm": 0.197,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.36,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Forrest Creek Ranch",
-      "soilMoisture": 0.196,
-      "soilMoisture1to3cm": 0.213,
+      "soilMoisture": 0.191,
+      "soilMoisture1to3cm": 0.212,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "McKinney Roughs",
-      "soilMoisture": 0.093,
-      "soilMoisture1to3cm": 0.099,
+      "soilMoisture": 0.09,
+      "soilMoisture1to3cm": 0.098,
       "rainLast72h": 0.0,
       "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Bauerle Ranch",
-      "soilMoisture": 0.149,
+      "soilMoisture": 0.147,
       "soilMoisture1to3cm": 0.183,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.36,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 3
     },
     {
       "trail": "Grelle",
-      "soilMoisture": 0.131,
+      "soilMoisture": 0.132,
       "soilMoisture1to3cm": 0.174,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     },
     {
       "trail": "Shaffer Bend",
       "soilMoisture": 0.158,
       "soilMoisture1to3cm": 0.191,
       "rainLast72h": 0.0,
-      "evaporationLast72h": 0.35,
+      "evaporationLast72h": 0.34,
       "rainNext24h": 0.0,
-      "rainChance24h": 0
+      "rainChance24h": 2
     }
   ]
 }
