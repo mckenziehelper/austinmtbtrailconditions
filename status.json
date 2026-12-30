@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:42:38Z",
+  "updated": "2026-12-30T10:43:04Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -53,9 +53,9 @@
     },
     {
       "trail": "Bluff Creek Ranch",
-      "status": "closed",
-      "statusNote": "Ranch website says the course is closed (checked Dec 26)",
-      "source": "https://bcrwarda.com/"
+      "status": "caution",
+      "statusNote": "Open now; Excruciation Exam race Sat Jan 2 may close day riding",
+      "source": "https://bcrwarda.com/events"
     },
     {
       "trail": "Emma Long",
