@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:08:28Z",
+  "updated": "2026-12-30T11:29:11Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -23,7 +23,7 @@
       "soilMoisture": 0.164,
       "rainChance24h": 0,
       "crossingStage": 1.68,
-      "crossingFlow": 0.0,
+      "crossingFlow": null,
       "source": "claude",
       "reason": "No rain this week, 0.04 in. in two weeks; limestone is dry and the creek has no flow.",
       "status": "open",
@@ -133,7 +133,7 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
+      "temperature": "Very Cold",
       "soilMoisture": 0.165,
       "rainChance24h": 0,
       "source": "claude",
@@ -391,7 +391,7 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Very Cold"
     },
     {
       "station": "Florence 3 SW",
