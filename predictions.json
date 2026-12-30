@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30T11:29:11Z",
+  "updated": "2026-12-30T18:56:39Z",
   "results": [
     {
       "trail": "Brushy Creek",
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.146,
+      "temperature": "Cool",
+      "soilMoisture": 0.145,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks; even the slow-draining creek sections have had time to dry.",
@@ -19,11 +19,11 @@
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.164,
+      "temperature": "Cool",
+      "soilMoisture": 0.163,
       "rainChance24h": 0,
-      "crossingStage": 1.68,
-      "crossingFlow": null,
+      "crossingStage": 1.69,
+      "crossingFlow": 0.0,
       "source": "claude",
       "reason": "No rain this week, 0.04 in. in two weeks; limestone is dry and the creek has no flow.",
       "status": "open",
@@ -34,8 +34,8 @@
       "station": "Pflugerville 3 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.176,
+      "temperature": "Cool",
+      "soilMoisture": 0.174,
       "rainChance24h": 0,
       "crossingStage": 0.03,
       "crossingFlow": null,
@@ -49,10 +49,10 @@
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.156,
+      "temperature": "Cool",
+      "soilMoisture": 0.154,
       "rainChance24h": 0,
-      "crossingStage": 3.26,
+      "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
       "reason": "No rain this week, 0.05 in. in two weeks; Slaughter Creek has no flow.",
@@ -64,8 +64,8 @@
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.146,
+      "temperature": "Cool",
+      "soilMoisture": 0.145,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks; both shaded and open sections are dry.",
@@ -77,8 +77,8 @@
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold",
-      "soilMoisture": 0.176,
+      "temperature": "Cool",
+      "soilMoisture": 0.174,
       "rainChance24h": 0,
       "crossingStage": 1.48,
       "crossingFlow": 1.41,
@@ -92,8 +92,8 @@
       "station": "Bull Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.176,
+      "temperature": "Mild",
+      "soilMoisture": 0.174,
       "rainChance24h": 0,
       "crossingStage": 1.48,
       "crossingFlow": 1.41,
@@ -107,8 +107,8 @@
       "station": "Lakeway 2 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.153,
+      "temperature": "Mild",
+      "soilMoisture": 0.15,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.06 in. in two weeks; soil is fairly dry.",
@@ -120,8 +120,8 @@
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.165,
+      "temperature": "Mild",
+      "soilMoisture": 0.163,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.01 in. this week, none in 3 days; shaded dirt and rock are dry.",
@@ -133,8 +133,8 @@
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold",
-      "soilMoisture": 0.165,
+      "temperature": "Cool",
+      "soilMoisture": 0.163,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.01 in. in two weeks; rocky trail is dry.",
@@ -146,8 +146,8 @@
       "station": "Waldeck 1 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.135,
+      "temperature": "Mild",
+      "soilMoisture": 0.131,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.26 in. in two weeks; soil has dried even under the pines.",
@@ -160,8 +160,8 @@
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.182,
+      "temperature": "Cool",
+      "soilMoisture": 0.18,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.06 in. in two weeks; limestone ledges are dry.",
@@ -173,8 +173,8 @@
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.148,
+      "temperature": "Mild",
+      "soilMoisture": 0.147,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks, so the rock is dry.",
@@ -187,9 +187,9 @@
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.147,
-      "rainChance24h": 1,
+      "temperature": "Cool",
+      "soilMoisture": 0.145,
+      "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.01 in. in two weeks; limestone is dry.",
       "status": "open",
@@ -200,8 +200,8 @@
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.15,
+      "temperature": "Cool",
+      "soilMoisture": 0.148,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks; rocky trails and small stream crossings are dry.",
@@ -213,8 +213,8 @@
       "station": "Onion Creek at Hwy 183, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.164,
+      "temperature": "Mild",
+      "soilMoisture": 0.163,
       "rainChance24h": 0,
       "crossingStage": 4.63,
       "crossingFlow": 2.23,
@@ -228,8 +228,8 @@
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.146,
+      "temperature": "Mild",
+      "soilMoisture": 0.144,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain in two weeks; sandy singletrack and limestone are dry.",
@@ -241,8 +241,8 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.16,
+      "temperature": "Cool",
+      "soilMoisture": 0.157,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.02 in. in two weeks; trail is dry.",
@@ -255,8 +255,8 @@
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.124,
+      "temperature": "Mild",
+      "soilMoisture": 0.119,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.31 in. in two weeks; soil is dry, even in the shade.",
@@ -268,8 +268,8 @@
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.094,
+      "temperature": "Cool",
+      "soilMoisture": 0.09,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week and very dry soil.",
@@ -281,8 +281,8 @@
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold",
-      "soilMoisture": 0.176,
+      "temperature": "Cool",
+      "soilMoisture": 0.174,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.10 in. in two weeks; rocks and roots are dry.",
@@ -294,8 +294,8 @@
       "station": "Cedar Creek 3 WSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.194,
+      "temperature": "Mild",
+      "soilMoisture": 0.191,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.26 in. in two weeks; shaded dirt has had time to dry.",
@@ -308,8 +308,8 @@
       "station": "Cedar Creek near Bastrop",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.091,
+      "temperature": "Mild",
+      "soilMoisture": 0.088,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.39 in. in two weeks; topsoil is very dry.",
@@ -321,10 +321,10 @@
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.151,
+      "temperature": "Cool",
+      "soilMoisture": 0.149,
       "rainChance24h": 0,
-      "crossingStage": 3.26,
+      "crossingStage": 3.27,
       "crossingFlow": 0.0,
       "source": "claude",
       "reason": "No rain this week, 0.05 in. in two weeks; the flood-prone loop is dry.",
@@ -336,8 +336,8 @@
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.138,
+      "temperature": "Mild",
+      "soilMoisture": 0.136,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "Only 0.01 in. this week, none in 3 days; rocky trail is dry.",
@@ -349,8 +349,8 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold",
-      "soilMoisture": 0.162,
+      "temperature": "Cool",
+      "soilMoisture": 0.159,
       "rainChance24h": 0,
       "source": "claude",
       "reason": "No rain this week, 0.01 in. in two weeks; ranch trails are dry.",
@@ -361,115 +361,115 @@
       "station": "Barton Creek at Loop 360, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Cedar Creek 3 WSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Cedar Creek near Bastrop",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Cedar Park 3 SSW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Colorado River at Smithville",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Cow Creek near Lago Vista",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Florence 3 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Fredericksburg 10 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Johnson City 10 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Jollyville 2 SW",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Very Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Lake Austin at Cortana Shores",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Lakeway 2 E",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Lakeway 6 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Manchaca 4 W",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Pflugerville 3 SSE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     },
     {
       "station": "Spicewood 2 NNE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Mild"
     },
     {
       "station": "Tow 10 ESE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Cold"
+      "temperature": "Cool"
     }
   ]
 }
