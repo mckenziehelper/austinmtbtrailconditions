@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:08:33Z",
+  "updated": "2026-12-31T11:50:24Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -22,8 +22,8 @@
       "temperature": "Cool",
       "soilMoisture": 0.165,
       "rainChance24h": 0,
-      "crossingStage": 1.69,
-      "crossingFlow": null,
+      "crossingStage": 1.68,
+      "crossingFlow": 0.0,
       "source": "claude",
       "reason": "No rain in a week, only 0.04 in. in two weeks; rocky and the creek shows no flow.",
       "status": "open",
@@ -216,8 +216,8 @@
       "temperature": "Cool",
       "soilMoisture": 0.165,
       "rainChance24h": 0,
-      "crossingStage": 4.64,
-      "crossingFlow": 2.3,
+      "crossingStage": 4.65,
+      "crossingFlow": 2.38,
       "source": "claude",
       "reason": "No rain in a week, 0.09 in. in two weeks; Onion Creek is low at 2.3 cfs.",
       "status": "open",
