@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:08:08Z",
+  "updated": "2027-01-02T20:08:10Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -9,12 +9,12 @@
     {
       "trail": "Barton Creek Greenbelt",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.04 in. in two weeks; rocky, and the creek shows no flow."
+      "reason": "No rain in a week; rocky, and the creek shows no flow."
     },
     {
       "trail": "Walnut Creek",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.04 in. in two weeks; shaded dirt is dry and the creek is very low."
+      "reason": "No rain in a week, 0.04 in. in two weeks; shaded dirt is dry and the creek very low."
     },
     {
       "trail": "South Austin Trail Network",
@@ -24,7 +24,7 @@
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and only a trace forecast; dry."
+      "reason": "No rain in two weeks; dry."
     },
     {
       "trail": "St Edwards",
@@ -44,7 +44,7 @@
     {
       "trail": "Muleshoe Bend",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.02 in. in two weeks; even the shaded ground is dry."
+      "reason": "No rain in a week, 0.02 in. in two weeks; even shaded ground is dry."
     },
     {
       "trail": "Pace Bend",
@@ -54,7 +54,7 @@
     {
       "trail": "Bluff Creek Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.26 in. in two weeks; soil is dry despite shade."
+      "reason": "No rain in a week, 0.26 in. in two weeks; soil is dry despite heavy shade."
     },
     {
       "trail": "Emma Long",
@@ -64,7 +64,7 @@
     {
       "trail": "Flat Rock Ranch",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and none forecast; rocky ground is dry."
+      "reason": "No rain in two weeks; rocky ground is dry."
     },
     {
       "trail": "Lake Georgetown",
@@ -74,7 +74,7 @@
     {
       "trail": "Pedernales Falls",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and none forecast; rocky trails are dry."
+      "reason": "No rain in two weeks; rocky trails are dry."
     },
     {
       "trail": "McKinney Falls",
@@ -84,12 +84,12 @@
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and none forecast; dirt singletrack is dry."
+      "reason": "No rain in two weeks; dirt singletrack is dry."
     },
     {
       "trail": "Reveille Peak Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.02 in. in two weeks; dry, with none forecast."
+      "reason": "No rain in a week, 0.02 in. in two weeks; ground is dry."
     },
     {
       "trail": "Rocky Hill Ranch",
@@ -129,7 +129,7 @@
     {
       "trail": "Shaffer Bend",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.01 in. in two weeks; dry, with none forecast."
+      "reason": "No rain in a week, 0.01 in. in two weeks; dry."
     }
   ]
 }
