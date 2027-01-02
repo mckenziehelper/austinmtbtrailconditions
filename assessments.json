@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T20:08:06Z",
+  "updated": "2027-01-02T11:08:08Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -24,22 +24,22 @@
     {
       "trail": "Suburban Ninja",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and none forecast; even shaded sections are dry."
+      "reason": "No rain in two weeks and only a trace forecast; dry."
     },
     {
       "trail": "St Edwards",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.10 in. in two weeks; Bull Creek is low at about 1 cfs."
+      "reason": "No rain in a week, 0.10 in. in two weeks; Bull Creek is low, under 2 cfs."
     },
     {
       "trail": "Bull Creek",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.04 in. in two weeks; crossings are low at about 1 cfs."
+      "reason": "No rain in a week, 0.04 in. in two weeks; crossings are low, under 2 cfs."
     },
     {
       "trail": "Mt Lakeway",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.06 in. in two weeks; dry, with none forecast."
+      "reason": "No rain in a week, 0.06 in. in two weeks; dry."
     },
     {
       "trail": "Muleshoe Bend",
@@ -84,7 +84,7 @@
     {
       "trail": "Reimers Ranch",
       "prediction": "Dry",
-      "reason": "No rain in two weeks and none forecast; sandy singletrack is dry."
+      "reason": "No rain in two weeks and none forecast; dirt singletrack is dry."
     },
     {
       "trail": "Reveille Peak Ranch",
@@ -104,7 +104,7 @@
     {
       "trail": "Thumper",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.10 in. in two weeks; dry, with none forecast."
+      "reason": "No rain in a week, 0.10 in. in two weeks; dry."
     },
     {
       "trail": "Forrest Creek Ranch",
@@ -119,7 +119,7 @@
     {
       "trail": "Bauerle Ranch",
       "prediction": "Dry",
-      "reason": "No rain in a week, 0.05 in. in two weeks; flood-prone, slow-draining ground is dry."
+      "reason": "No rain in a week, 0.05 in. in two weeks; even slow-draining ground is dry."
     },
     {
       "trail": "Grelle",
