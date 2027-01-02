@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T20:08:22Z",
+  "updated": "2027-01-02T20:26:50Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -349,7 +349,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild",
+      "temperature": "Warm",
       "soilMoisture": 0.164,
       "rainChance24h": 67,
       "source": "claude",
@@ -445,7 +445,7 @@
       "station": "Marble Falls 6 ENE",
       "prediction": "Dry",
       "isDry": true,
-      "temperature": "Mild"
+      "temperature": "Warm"
     },
     {
       "station": "Onion Creek at Hwy 183, Austin",
