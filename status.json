@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:43:04Z",
+  "updated": "2027-01-02T10:43:30Z",
   "results": [
     {
       "trail": "Brushy Creek",
@@ -9,37 +9,34 @@
     {
       "trail": "Barton Creek Greenbelt",
       "status": "open",
-      "source": "https://www.trailforks.com/region/barton-creek-greenbelt-13781/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Walnut Creek",
       "status": "open",
-      "source": "https://www.trailforks.com/region/walnut-creek-metropolitan-park/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "South Austin Trail Network",
-      "status": "open",
-      "source": "https://www.trailforks.com/region/south-austin-trail-network-satn/status/"
+      "status": "open"
     },
     {
       "trail": "Suburban Ninja",
-      "status": "open",
-      "source": "https://www.trailforks.com/region/suburban-ninja-christ-church-41760/status/"
+      "status": "open"
     },
     {
       "trail": "St Edwards",
       "status": "open",
-      "source": "https://www.trailforks.com/region/st-edwards-greenbelt-19610/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Bull Creek",
       "status": "open",
-      "source": "https://www.trailforks.com/region/bull-creek-greenbelt/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Mt Lakeway",
-      "status": "open",
-      "source": "https://www.trailforks.com/region/canyonlands-mt-lakeway-43041/status/"
+      "status": "open"
     },
     {
       "trail": "Muleshoe Bend",
@@ -49,29 +46,27 @@
     {
       "trail": "Pace Bend",
       "status": "open",
-      "source": "https://www.trailforks.com/region/pace-bend/status/"
+      "source": "https://parks.traviscountytx.gov/parks/pace-bend"
     },
     {
       "trail": "Bluff Creek Ranch",
       "status": "caution",
-      "statusNote": "Open now; Excruciation Exam race Sat Jan 2 may close day riding",
+      "statusNote": "Course open, but Excruciation Exam race is on today, Sat Jan 2",
       "source": "https://bcrwarda.com/events"
     },
     {
       "trail": "Emma Long",
       "status": "open",
-      "source": "https://www.trailforks.com/region/emma-long-metropolitan-park/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Flat Rock Ranch",
-      "status": "closed",
-      "statusNote": "Closed for hunting season; reopens Jan 1, 2027",
+      "status": "open",
       "source": "https://flatrockranchtx.com/"
     },
     {
       "trail": "Lake Georgetown",
-      "status": "open",
-      "source": "https://www.trailforks.com/region/lake-georgetown/status/"
+      "status": "open"
     },
     {
       "trail": "Pedernales Falls",
@@ -96,8 +91,9 @@
     },
     {
       "trail": "Rocky Hill Ranch",
-      "status": "open",
-      "source": "https://www.rockyhillranch.com/"
+      "status": "caution",
+      "statusNote": "Open for day use, but Excruciation Exam race is on today, Sat Jan 2",
+      "source": "https://www.rockyhillranch.com/events"
     },
     {
       "trail": "Spider Mountain",
@@ -107,7 +103,7 @@
     {
       "trail": "Thumper",
       "status": "open",
-      "source": "https://www.trailforks.com/region/dominion-at-great-hills-park-13787/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Forrest Creek Ranch",
@@ -123,7 +119,7 @@
     {
       "trail": "Bauerle Ranch",
       "status": "open",
-      "source": "https://www.trailforks.com/region/bauerle-ranch-58155/status/"
+      "source": "https://www.austintexas.gov/parks/parks-and-recreation-facilities-closures"
     },
     {
       "trail": "Grelle",
